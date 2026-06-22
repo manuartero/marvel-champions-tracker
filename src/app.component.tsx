@@ -1,4 +1,4 @@
-import styles from './App.module.css'
+import styles from './app.module.css'
 
 export default function App() {
   return (
