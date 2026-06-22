@@ -3,7 +3,7 @@
     "id": 1,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -19,7 +19,7 @@
     "id": 2,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Justice"
       }
     ],
@@ -71,7 +71,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Justice"
       }
     ],
@@ -143,7 +143,7 @@
     "id": 9,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Protection"
       }
     ],
@@ -161,7 +161,7 @@
     "id": 10,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Leadership"
       }
     ],
@@ -177,7 +177,7 @@
     "id": 11,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Leadership"
       }
     ],
@@ -195,7 +195,7 @@
     "id": 12,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Leadership"
       },
       {
@@ -217,11 +217,11 @@
     "id": 13,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       },
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Justice"
       }
     ],
@@ -289,7 +289,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
@@ -309,12 +309,12 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": null,
       "standard-set": "I"
     },
@@ -329,12 +329,12 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": null,
       "standard-set": "I"
     },
@@ -349,12 +349,12 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": null,
       "standard-set": "I"
     },
@@ -369,12 +369,12 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": null,
       "standard-set": "I"
     },
@@ -389,12 +389,12 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": null,
       "standard-set": "I"
     },
@@ -409,7 +409,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
@@ -429,7 +429,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Antman",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
@@ -445,7 +445,7 @@
     "id": 25,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       }
     ],
@@ -461,11 +461,11 @@
     "id": 26,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       },
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Leadership"
       }
     ],
@@ -485,12 +485,12 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Cap Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": null,
       "standard-set": "I"
     },
@@ -501,11 +501,11 @@
     "id": 28,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Justice"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -521,11 +521,11 @@
     "id": 29,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Justice"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -541,11 +541,11 @@
     "id": 30,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Justice"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -561,11 +561,11 @@
     "id": 31,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Justice"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -581,16 +581,16 @@
     "id": 32,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Justice"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": null,
       "standard-set": "I"
     },
@@ -601,11 +601,11 @@
     "id": 33,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Justice"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -630,7 +630,7 @@
       }
     ],
     "scenario": {
-      "villain": "Zemo",
+      "villain": "Baron Zemo",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -661,7 +661,7 @@
     "id": 36,
     "heroes": [
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -695,7 +695,7 @@
     "id": 38,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       }
     ],
@@ -714,7 +714,7 @@
     "id": 39,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       },
       {
@@ -734,7 +734,7 @@
     "id": 40,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       },
       {
@@ -763,7 +763,7 @@
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": [
         "Break. Crew"
       ],
@@ -799,7 +799,7 @@
     "id": 43,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       },
       {
@@ -821,7 +821,7 @@
     "id": 44,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
@@ -857,12 +857,12 @@
     "id": 46,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": null,
       "standard-set": "I"
     },
@@ -873,12 +873,12 @@
     "id": 47,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": null,
       "standard-set": "I"
     },
@@ -889,12 +889,12 @@
     "id": 48,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": null,
       "standard-set": "I"
     },
@@ -905,16 +905,16 @@
     "id": 49,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       },
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Aggression"
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": null,
       "standard-set": "I"
     },
@@ -925,7 +925,7 @@
     "id": 50,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Aggression"
       }
     ],
@@ -941,7 +941,7 @@
     "id": 51,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
@@ -957,7 +957,7 @@
     "id": 52,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
@@ -973,7 +973,7 @@
     "id": 53,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
@@ -989,7 +989,7 @@
     "id": 54,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
@@ -1005,7 +1005,7 @@
     "id": 55,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
@@ -1021,12 +1021,12 @@
     "id": 56,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": [
         "Break. Crew"
       ],
@@ -1039,12 +1039,12 @@
     "id": 57,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1060,7 +1060,7 @@
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1107,7 +1107,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
@@ -1389,7 +1389,7 @@
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": [
         "Hydra Assault"
       ],
@@ -1427,7 +1427,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1447,7 +1447,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1467,7 +1467,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1487,7 +1487,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1507,7 +1507,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1547,7 +1547,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -1582,7 +1582,7 @@
         "aspect": "Protection"
       },
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
@@ -1602,7 +1602,7 @@
         "aspect": "Protection"
       },
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
@@ -1618,7 +1618,7 @@
     "id": 87,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Justice"
       }
     ],
@@ -1634,7 +1634,7 @@
     "id": 88,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Protection"
       }
     ],
@@ -1650,7 +1650,7 @@
     "id": 89,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Protection"
       }
     ],
@@ -1666,7 +1666,7 @@
     "id": 90,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Protection"
       }
     ],
@@ -1682,7 +1682,7 @@
     "id": 91,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Protection"
       }
     ],
@@ -1700,11 +1700,11 @@
     "id": 92,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Protection"
       },
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Justice"
       }
     ],
@@ -1722,11 +1722,11 @@
     "id": 93,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Protection"
       },
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Justice"
       }
     ],
@@ -1744,7 +1744,7 @@
     "id": 94,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Justice"
       }
     ],
@@ -1836,7 +1836,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -1856,7 +1856,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -1874,7 +1874,7 @@
     "id": 101,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Protection"
       }
     ],
@@ -1892,7 +1892,7 @@
     "id": 102,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Protection"
       }
     ],
@@ -1910,7 +1910,7 @@
     "id": 103,
     "heroes": [
       {
-        "hero": "Cap. Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -2020,12 +2020,12 @@
     "id": 109,
     "heroes": [
       {
-        "hero": "Sp//dr",
+        "hero": "SP//dr",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": null,
       "standard-set": "I"
     },
@@ -2041,7 +2041,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": null,
       "standard-set": "I"
     },
@@ -2057,7 +2057,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": null,
       "standard-set": "I"
     },
@@ -2073,7 +2073,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": [
         "Bomb"
       ],
@@ -2091,7 +2091,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": [
         "Bomb"
       ],
@@ -2109,7 +2109,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": [
         "White Queen"
       ],
@@ -2127,7 +2127,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "L. DeathStrike"
       ],
@@ -2145,7 +2145,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "L. DeathStrike"
       ],
@@ -2231,7 +2231,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Rhino"
       ],
@@ -2267,7 +2267,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -2285,7 +2285,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -2303,7 +2303,7 @@
       }
     ],
     "scenario": {
-      "villain": "Centinels",
+      "villain": "Sentinels",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -2321,7 +2321,7 @@
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": [
         "Break. Crew"
       ],
@@ -2339,7 +2339,7 @@
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": [
         "Break. Crew"
       ],
@@ -2601,7 +2601,7 @@
     "id": 143,
     "heroes": [
       {
-        "hero": "Cap America",
+        "hero": "Captain America",
         "aspect": "Leadership"
       },
       {
@@ -2621,11 +2621,11 @@
     "id": 144,
     "heroes": [
       {
-        "hero": "Strange",
+        "hero": "Doctor Strange",
         "aspect": "Protection"
       },
       {
-        "hero": "Cap America",
+        "hero": "Captain America",
         "aspect": "Leadership"
       }
     ],
@@ -2641,7 +2641,7 @@
     "id": 145,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       },
       {
@@ -2730,7 +2730,7 @@
     "id": 150,
     "heroes": [
       {
-        "hero": "She Hulk",
+        "hero": "She-Hulk",
         "aspect": "Leadership"
       }
     ],
@@ -2748,7 +2748,7 @@
     "id": 151,
     "heroes": [
       {
-        "hero": "SP//DR",
+        "hero": "SP//dr",
         "aspect": "Protection"
       }
     ],
@@ -2767,7 +2767,7 @@
     "id": 152,
     "heroes": [
       {
-        "hero": "SP//DR",
+        "hero": "SP//dr",
         "aspect": "Protection"
       }
     ],
@@ -2847,7 +2847,7 @@
     "id": 156,
     "heroes": [
       {
-        "hero": "Ms Marvel",
+        "hero": "Ms. Marvel",
         "aspect": "Protection"
       },
       {
@@ -2855,7 +2855,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "She Hulk",
+        "hero": "She-Hulk",
         "aspect": "Justice"
       }
     ],
@@ -2871,7 +2871,7 @@
     "id": 157,
     "heroes": [
       {
-        "hero": "Cap Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Protection"
       }
     ],
@@ -2887,11 +2887,11 @@
     "id": 158,
     "heroes": [
       {
-        "hero": "Cap Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Protection"
       },
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Leadership"
       }
     ],
@@ -2907,7 +2907,7 @@
     "id": 159,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Leadership"
       }
     ],
@@ -2923,7 +2923,7 @@
     "id": 160,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Leadership"
       }
     ],
@@ -2990,7 +2990,7 @@
     "id": 164,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Leadership"
       }
     ],
@@ -3006,7 +3006,7 @@
     "id": 165,
     "heroes": [
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Leadership"
       }
     ],
@@ -3104,7 +3104,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Leadership"
       }
     ],
@@ -3122,7 +3122,7 @@
     "id": 171,
     "heroes": [
       {
-        "hero": "Cap Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -3143,7 +3143,7 @@
     "id": 172,
     "heroes": [
       {
-        "hero": "Cap Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -3164,7 +3164,7 @@
     "id": 173,
     "heroes": [
       {
-        "hero": "Cap Marvel",
+        "hero": "Captain Marvel",
         "aspect": "Aggression"
       }
     ],
@@ -3245,7 +3245,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       }
     ],
@@ -3264,11 +3264,11 @@
     "id": 178,
     "heroes": [
       {
-        "hero": "Mercurio",
+        "hero": "Quicksilver",
         "aspect": "Protection"
       },
       {
-        "hero": "Ant Man",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
@@ -3284,11 +3284,11 @@
     "id": 179,
     "heroes": [
       {
-        "hero": "Mercurio",
+        "hero": "Quicksilver",
         "aspect": "Protection"
       },
       {
-        "hero": "Ant Man",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
@@ -3332,7 +3332,7 @@
         "aspect": "Protection"
       },
       {
-        "hero": "Cap America",
+        "hero": "Captain America",
         "aspect": "Leadership"
       }
     ],
@@ -3348,11 +3348,11 @@
     "id": 182,
     "heroes": [
       {
-        "hero": "Spider Ham",
+        "hero": "Spider-Ham",
         "aspect": "Justice"
       },
       {
-        "hero": "Sp//dr",
+        "hero": "SP//dr",
         "aspect": "Protection"
       }
     ],
@@ -3377,7 +3377,7 @@
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": null,
       "standard-set": "I"
     },
@@ -3388,12 +3388,12 @@
     "id": 184,
     "heroes": [
       {
-        "hero": "Colosso",
+        "hero": "Colossus",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Reavers"
       ],
@@ -3406,12 +3406,12 @@
     "id": 185,
     "heroes": [
       {
-        "hero": "Colosso",
+        "hero": "Colossus",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -3424,12 +3424,12 @@
     "id": 186,
     "heroes": [
       {
-        "hero": "Colosso",
+        "hero": "Colossus",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -3447,7 +3447,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -3460,7 +3460,7 @@
     "id": 188,
     "heroes": [
       {
-        "hero": "Colosso",
+        "hero": "Colossus",
         "aspect": "Protection"
       }
     ],
@@ -3481,7 +3481,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -3499,7 +3499,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -3517,7 +3517,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Hydra Patrol"
       ],
@@ -3548,7 +3548,7 @@
     "id": 193,
     "heroes": [
       {
-        "hero": "Colosso",
+        "hero": "Colossus",
         "aspect": "Protection"
       }
     ],
@@ -3589,7 +3589,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": [
         "Juggernaut"
       ],
@@ -3607,7 +3607,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": [
         "Juggernaut"
       ],
@@ -3657,7 +3657,7 @@
     "id": 199,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       },
       {
@@ -3677,7 +3677,7 @@
     "id": 200,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       },
       {
@@ -3697,7 +3697,7 @@
     "id": 201,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       }
     ],
@@ -3713,7 +3713,7 @@
     "id": 202,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       }
     ],
@@ -3729,7 +3729,7 @@
     "id": 203,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       }
     ],
@@ -3761,7 +3761,7 @@
     "id": 205,
     "heroes": [
       {
-        "hero": "Star Lord",
+        "hero": "Star-Lord",
         "aspect": "Leadership"
       },
       {
@@ -3781,7 +3781,7 @@
     "id": 206,
     "heroes": [
       {
-        "hero": "Star Lord",
+        "hero": "Star-Lord",
         "aspect": "Leadership"
       }
     ],
@@ -3797,7 +3797,7 @@
     "id": 207,
     "heroes": [
       {
-        "hero": "Star Lord",
+        "hero": "Star-Lord",
         "aspect": "Leadership"
       }
     ],
@@ -3891,11 +3891,11 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Iron Heart",
+        "hero": "Ironheart",
         "aspect": "Leadership"
       },
       {
-        "hero": "Dr. Strange",
+        "hero": "Doctor Strange",
         "aspect": "Protection"
       }
     ],
@@ -3915,7 +3915,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Star Lord",
+        "hero": "Star-Lord",
         "aspect": "Leadership"
       }
     ],
@@ -3949,12 +3949,12 @@
     "id": 215,
     "heroes": [
       {
-        "hero": "Ghost Spider",
+        "hero": "Ghost-Spider",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Sinister 6",
+      "villain": "Sinister Six",
       "modulars": null,
       "standard-set": "I"
     },
@@ -3965,7 +3965,7 @@
     "id": 216,
     "heroes": [
       {
-        "hero": "Start Lord",
+        "hero": "Star-Lord",
         "aspect": "Justice"
       }
     ],
@@ -3981,7 +3981,7 @@
     "id": 217,
     "heroes": [
       {
-        "hero": "Start Lord",
+        "hero": "Star-Lord",
         "aspect": "Justice"
       }
     ],
@@ -3997,7 +3997,7 @@
     "id": 218,
     "heroes": [
       {
-        "hero": "Start Lord",
+        "hero": "Star-Lord",
         "aspect": "Justice"
       }
     ],
@@ -4015,7 +4015,7 @@
     "id": 219,
     "heroes": [
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Aggression"
       }
     ],
@@ -4071,7 +4071,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Shadowcat",
+        "hero": "Kitty Pryde",
         "aspect": "Aggression"
       }
     ],
@@ -4092,7 +4092,7 @@
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": [
         "Ultron"
       ],
@@ -4110,7 +4110,7 @@
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": [
         "Ultron"
       ],
@@ -4123,12 +4123,12 @@
     "id": 225,
     "heroes": [
       {
-        "hero": "X23",
+        "hero": "X-23",
         "aspect": "Aggression"
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": [
         "Ultron"
       ],
@@ -4161,7 +4161,7 @@
     "id": 227,
     "heroes": [
       {
-        "hero": "X23",
+        "hero": "X-23",
         "aspect": "Protection"
       }
     ],
@@ -4177,7 +4177,7 @@
     "id": 228,
     "heroes": [
       {
-        "hero": "X23",
+        "hero": "X-23",
         "aspect": "Protection"
       }
     ],
@@ -4193,7 +4193,7 @@
     "id": 229,
     "heroes": [
       {
-        "hero": "X23",
+        "hero": "X-23",
         "aspect": "Protection"
       }
     ],
@@ -4277,7 +4277,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Ant Man",
+        "hero": "Ant-Man",
         "aspect": "Leadership"
       }
     ],
@@ -4293,7 +4293,7 @@
     "id": 234,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Justice"
       }
     ],
@@ -4312,7 +4312,7 @@
     "id": 235,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Justice"
       }
     ],
@@ -4356,7 +4356,7 @@
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": [
         "Kang"
       ],
@@ -4374,7 +4374,7 @@
       }
     ],
     "scenario": {
-      "villain": "Task Master",
+      "villain": "Taskmaster",
       "modulars": [
         "Kang"
       ],
@@ -4391,12 +4391,12 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Ice Man",
+        "hero": "Iceman",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": null,
       "standard-set": "EXPERT"
     },
@@ -4411,7 +4411,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Dr. Strange",
+        "hero": "Doctor Strange",
         "aspect": "Protection"
       }
     ],
@@ -4497,7 +4497,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Cap. America",
+        "hero": "Captain America",
         "aspect": "Leadership"
       }
     ],
@@ -4569,7 +4569,7 @@
     "id": 248,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       }
     ],
@@ -4590,7 +4590,7 @@
     "id": 249,
     "heroes": [
       {
-        "hero": "Dr Strange",
+        "hero": "Doctor Strange",
         "aspect": "Protection"
       },
       {
@@ -4610,7 +4610,7 @@
     "id": 250,
     "heroes": [
       {
-        "hero": "Warlock",
+        "hero": "Adam Warlock",
         "aspect": null
       }
     ],
@@ -4676,7 +4676,7 @@
       }
     ],
     "scenario": {
-      "villain": "Horsemen",
+      "villain": "Four Horsemen",
       "modulars": null,
       "standard-set": "III"
     },
@@ -4692,7 +4692,7 @@
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "III"
     },
@@ -4708,7 +4708,7 @@
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "III"
     },
@@ -4724,7 +4724,7 @@
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "I"
     },
@@ -4740,7 +4740,7 @@
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "I"
     },
@@ -4836,7 +4836,7 @@
       }
     ],
     "scenario": {
-      "villain": "Horsemen",
+      "villain": "Four Horsemen",
       "modulars": [
         "Dark Riders"
       ],
@@ -4889,7 +4889,7 @@
         "aspect": "'Pool"
       },
       {
-        "hero": "Star Lord",
+        "hero": "Star-Lord",
         "aspect": "Aggression"
       },
       {
@@ -4914,7 +4914,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Bomb"
       ],
@@ -4932,7 +4932,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Bomb"
       ],
@@ -4950,7 +4950,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": [
         "Bomb"
       ],
@@ -4968,7 +4968,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5134,7 +5134,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5150,7 +5150,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5166,7 +5166,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5218,7 +5218,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5234,7 +5234,7 @@
       }
     ],
     "scenario": {
-      "villain": "Brotherhood",
+      "villain": "Mansion Attack",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5287,7 +5287,7 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Rocket",
+        "hero": "Rocket Raccoon",
         "aspect": "Protection"
       }
     ],
@@ -5373,7 +5373,7 @@
     "id": 293,
     "heroes": [
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Justice"
       },
       {
@@ -5401,12 +5401,12 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "EXPERT"
     },
@@ -5421,12 +5421,12 @@
         "aspect": "Justice"
       },
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "EXPERT"
     },
@@ -5437,7 +5437,7 @@
     "id": 296,
     "heroes": [
       {
-        "hero": "X23",
+        "hero": "X-23",
         "aspect": "Leadership"
       }
     ],
@@ -5473,12 +5473,12 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "X23",
+        "hero": "X-23",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Horsemen",
+      "villain": "Four Horsemen",
       "modulars": null,
       "standard-set": "III"
     },
@@ -5489,12 +5489,12 @@
     "id": 299,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Basic"
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": null,
       "standard-set": "III"
     },
@@ -5505,7 +5505,7 @@
     "id": 300,
     "heroes": [
       {
-        "hero": "Spiderman (MM)",
+        "hero": "Miles Morales",
         "aspect": "Basic"
       }
     ],
@@ -5521,7 +5521,7 @@
     "id": 301,
     "heroes": [
       {
-        "hero": "Iron Heart",
+        "hero": "Ironheart",
         "aspect": "Leadership"
       },
       {
@@ -5530,7 +5530,7 @@
       }
     ],
     "scenario": {
-      "villain": "Breaking Crew",
+      "villain": "Wrecking Crew",
       "modulars": null,
       "standard-set": "I"
     },
@@ -5689,7 +5689,7 @@
         "aspect": "Justice"
       },
       {
-        "hero": "She Hulk",
+        "hero": "She-Hulk",
         "aspect": "Aggression"
       }
     ],
@@ -5734,7 +5734,7 @@
       }
     ],
     "scenario": {
-      "villain": "Absorbing",
+      "villain": "Absorbing Man",
       "modulars": null,
       "standard-set": "EXPERT"
     },
@@ -5749,7 +5749,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -5771,7 +5771,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -5816,7 +5816,7 @@
       }
     ],
     "scenario": {
-      "villain": "Breaking Crew",
+      "villain": "Wrecking Crew",
       "modulars": null,
       "standard-set": "EXPERT"
     },
@@ -5906,7 +5906,7 @@
     "id": 321,
     "heroes": [
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -5924,12 +5924,12 @@
     "id": 322,
     "heroes": [
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": [
         "Cracy Bang"
       ],
@@ -5942,12 +5942,12 @@
     "id": 323,
     "heroes": [
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": [
         "Cracy Bang"
       ],
@@ -5965,7 +5965,7 @@
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": [
         "Cracy Bang"
       ],
@@ -5994,7 +5994,7 @@
     "id": 326,
     "heroes": [
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -6010,7 +6010,7 @@
     "id": 327,
     "heroes": [
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -6026,7 +6026,7 @@
     "id": 328,
     "heroes": [
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -6042,11 +6042,11 @@
     "id": 329,
     "heroes": [
       {
-        "hero": "Ice Man",
+        "hero": "Iceman",
         "aspect": "Aggression"
       },
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
@@ -6117,7 +6117,7 @@
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": [
         "Military Arsenal"
       ],
@@ -6134,12 +6134,12 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Night Crawler",
+        "hero": "Nightcrawler",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": [
         "Military Arsenal"
       ],
@@ -6152,7 +6152,7 @@
     "id": 335,
     "heroes": [
       {
-        "hero": "Rocket Racoon",
+        "hero": "Rocket Raccoon",
         "aspect": "Aggression"
       },
       {
@@ -6193,7 +6193,7 @@
       }
     ],
     "scenario": {
-      "villain": "Horsemen",
+      "villain": "Four Horsemen",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6209,7 +6209,7 @@
       }
     ],
     "scenario": {
-      "villain": "Apocalypsis",
+      "villain": "Apocalypse",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6229,7 +6229,7 @@
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": null,
       "standard-set": "I"
     },
@@ -6249,7 +6249,7 @@
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": null,
       "standard-set": "I"
     },
@@ -6301,7 +6301,7 @@
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": null,
       "standard-set": "I"
     },
@@ -6429,7 +6429,7 @@
       }
     ],
     "scenario": {
-      "villain": "Zemo",
+      "villain": "Baron Zemo",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6440,12 +6440,12 @@
     "id": 351,
     "heroes": [
       {
-        "hero": "Kitty",
+        "hero": "Kitty Pryde",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Zemo",
+      "villain": "Baron Zemo",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6456,12 +6456,12 @@
     "id": 352,
     "heroes": [
       {
-        "hero": "Kitty",
+        "hero": "Kitty Pryde",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Zemo",
+      "villain": "Baron Zemo",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6472,12 +6472,12 @@
     "id": 353,
     "heroes": [
       {
-        "hero": "Kitty",
+        "hero": "Kitty Pryde",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Zemo",
+      "villain": "Baron Zemo",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6488,12 +6488,12 @@
     "id": 354,
     "heroes": [
       {
-        "hero": "Kitty",
+        "hero": "Kitty Pryde",
         "aspect": "Leadership"
       }
     ],
     "scenario": {
-      "villain": "Zemo",
+      "villain": "Baron Zemo",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6504,7 +6504,7 @@
     "id": 355,
     "heroes": [
       {
-        "hero": "Ice Man",
+        "hero": "Iceman",
         "aspect": "Leadership"
       },
       {
@@ -6526,7 +6526,7 @@
     "id": 356,
     "heroes": [
       {
-        "hero": "Ice Man",
+        "hero": "Iceman",
         "aspect": "Leadership"
       },
       {
@@ -6601,7 +6601,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": [
         "Tom"
       ],
@@ -6619,7 +6619,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": [
         "Tom"
       ],
@@ -6637,7 +6637,7 @@
       }
     ],
     "scenario": {
-      "villain": "Sabertooth",
+      "villain": "Sabretooth",
       "modulars": [
         "Tom"
       ],
@@ -6655,7 +6655,7 @@
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6666,12 +6666,12 @@
     "id": 364,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6682,7 +6682,7 @@
     "id": 365,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       }
     ],
@@ -6721,7 +6721,7 @@
     "id": 367,
     "heroes": [
       {
-        "hero": "Spider Woman",
+        "hero": "Spider-Woman",
         "aspect": "Protection"
       },
       {
@@ -6730,7 +6730,7 @@
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": null,
       "standard-set": "III"
     },
@@ -6741,7 +6741,7 @@
     "id": 368,
     "heroes": [
       {
-        "hero": "Sp//dr",
+        "hero": "SP//dr",
         "aspect": "Aggression"
       }
     ],
@@ -6759,7 +6759,7 @@
     "id": 369,
     "heroes": [
       {
-        "hero": "Sp//dr",
+        "hero": "SP//dr",
         "aspect": "Basic"
       }
     ],
@@ -6775,7 +6775,7 @@
     "id": 370,
     "heroes": [
       {
-        "hero": "Sp//dr",
+        "hero": "SP//dr",
         "aspect": "Aggression"
       }
     ],
@@ -6800,7 +6800,7 @@
       }
     ],
     "scenario": {
-      "villain": "Widow",
+      "villain": "Black Widow",
       "modulars": [
         "Blizzard"
       ],
@@ -6854,7 +6854,7 @@
       }
     ],
     "scenario": {
-      "villain": "Breaking Crew",
+      "villain": "Wrecking Crew",
       "modulars": [
         "Crossbones",
         "Bomb",
@@ -6875,7 +6875,7 @@
       }
     ],
     "scenario": {
-      "villain": "Breaking Crew",
+      "villain": "Wrecking Crew",
       "modulars": [
         "Crossbones",
         "Bomb",
@@ -6919,7 +6919,7 @@
         "aspect": "Aggression"
       },
       {
-        "hero": "Rocket Racoon",
+        "hero": "Rocket Raccoon",
         "aspect": "Protection"
       }
     ],
@@ -6937,7 +6937,7 @@
     "id": 378,
     "heroes": [
       {
-        "hero": "Capitan America",
+        "hero": "Captain America",
         "aspect": "Protection"
       },
       {
@@ -6946,7 +6946,7 @@
       }
     ],
     "scenario": {
-      "villain": "Zola",
+      "villain": "Arnim Zola",
       "modulars": null,
       "standard-set": "EXPERT"
     },
@@ -6957,7 +6957,7 @@
     "id": 379,
     "heroes": [
       {
-        "hero": "Suri",
+        "hero": "Shuri",
         "aspect": "Justice"
       }
     ],
@@ -6975,7 +6975,7 @@
     "id": 380,
     "heroes": [
       {
-        "hero": "Suri",
+        "hero": "Shuri",
         "aspect": "Justice"
       }
     ],
@@ -6991,7 +6991,7 @@
     "id": 381,
     "heroes": [
       {
-        "hero": "Suri",
+        "hero": "Shuri",
         "aspect": "Leadership"
       }
     ],
@@ -7007,7 +7007,7 @@
     "id": 382,
     "heroes": [
       {
-        "hero": "Suri",
+        "hero": "Shuri",
         "aspect": "Leadership"
       }
     ],
@@ -7023,7 +7023,7 @@
     "id": 383,
     "heroes": [
       {
-        "hero": "Suri",
+        "hero": "Shuri",
         "aspect": "Leadership"
       }
     ],
@@ -7039,11 +7039,11 @@
     "id": 384,
     "heroes": [
       {
-        "hero": "Dr. Strange",
+        "hero": "Doctor Strange",
         "aspect": "Protection"
       },
       {
-        "hero": "Star Lord",
+        "hero": "Star-Lord",
         "aspect": "Leadership"
       }
     ],
@@ -7144,7 +7144,7 @@
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": [
         "infinites"
       ],
@@ -7162,7 +7162,7 @@
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": [
         "infinites"
       ],
@@ -7180,7 +7180,7 @@
       }
     ],
     "scenario": {
-      "villain": "Horsemen",
+      "villain": "Four Horsemen",
       "modulars": null,
       "standard-set": "III"
     },
@@ -7191,7 +7191,7 @@
     "id": 393,
     "heroes": [
       {
-        "hero": "Wonderman",
+        "hero": "Wonder Man",
         "aspect": "Leadership"
       },
       {
@@ -7232,7 +7232,7 @@
       }
     ],
     "scenario": {
-      "villain": "Mr. Sinister",
+      "villain": "Mister Sinister",
       "modulars": [
         "infinites"
       ],
@@ -7249,7 +7249,7 @@
         "aspect": "Leadership"
       },
       {
-        "hero": "Spiderman",
+        "hero": "Spider-Man",
         "aspect": "Protection"
       }
     ],
