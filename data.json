@@ -1,0 +1,7324 @@
+[
+  {
+    "id": 1,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 2,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 3,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 4,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 5,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Spiderman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 6,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 7,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Black Panther",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 8,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 9,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Hydra Legion"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 10,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 11,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Hydra Legion"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 12,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Black Panther",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "M.O.D.O.K."
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 13,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Spiderman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 14,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 15,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 16,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 17,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 18,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 19,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 20,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 21,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 22,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 23,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 24,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Antman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 25,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 26,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Spiderman",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 27,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Cap Marvel",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 28,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": true
+  },
+  {
+    "id": 29,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 30,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 31,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 32,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 33,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom Goblin",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 34,
+    "heroes": [
+      {
+        "hero": "Scarlet Witch",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Black Panther",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Zemo",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 35,
+    "heroes": [
+      {
+        "hero": "Scarlet Witch",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Symbiote"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 36,
+    "heroes": [
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Symbiote"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 37,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 38,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Crossfire",
+        "Streets"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 39,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 40,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 41,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": [
+        "Break. Crew"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 42,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Emergency",
+        "Hawkeye"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 43,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": [
+        "Beasts"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 44,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 45,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 46,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 47,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 48,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 49,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 50,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 51,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 52,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 53,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 54,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 55,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 56,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": [
+        "Break. Crew"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 57,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 58,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 59,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 60,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 61,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 62,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 63,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 64,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector I",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 65,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector I",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 66,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector I",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 67,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 68,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 69,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 70,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 71,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Nebula",
+      "modulars": null,
+      "standard-set": "I",
+      "notes": [
+        "no tech. surge"
+      ]
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 72,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 73,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 74,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 75,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": [
+        "Hydra Assault"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 76,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 77,
+    "heroes": [
+      {
+        "hero": "Colossus",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 78,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 79,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 80,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 81,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 82,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 83,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 84,
+    "heroes": [
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 85,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 86,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 87,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 88,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 89,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 90,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 91,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 92,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Spider Woman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 93,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Spider Woman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Criminals"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 94,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Centinels"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 95,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Centinels"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 96,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Centinels"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 97,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 98,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": [
+        "Kree"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 99,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 100,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": [
+        "Milano"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 101,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": [
+        "Milano"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 102,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Nebula",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 103,
+    "heroes": [
+      {
+        "hero": "Cap. Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Nebula",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 104,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Osborn Tech"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 105,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Osborn Tech",
+        "Symbiote"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 106,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Osborn Tech",
+        "Symbiote"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 107,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Osborn Tech"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 108,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Osborn Tech"
+      ],
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 109,
+    "heroes": [
+      {
+        "hero": "Sp//dr",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 110,
+    "heroes": [
+      {
+        "hero": "Vision",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 111,
+    "heroes": [
+      {
+        "hero": "Vision",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 112,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": [
+        "Bomb"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 113,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": [
+        "Bomb"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 114,
+    "heroes": [
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": [
+        "White Queen"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 115,
+    "heroes": [
+      {
+        "hero": "Colossus",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "L. DeathStrike"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 116,
+    "heroes": [
+      {
+        "hero": "Colossus",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "L. DeathStrike"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 117,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": [
+        "Brotherhood"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 118,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": [
+        "Brotherhood"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 119,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 120,
+    "heroes": [
+      {
+        "hero": "Scarlet Witch",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 121,
+    "heroes": [
+      {
+        "hero": "Scarlet Witch",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Rhino"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 122,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Milano"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 123,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 124,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 125,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Centinels",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 126,
+    "heroes": [
+      {
+        "hero": "She-Hulk",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": [
+        "Break. Crew"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 127,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": [
+        "Break. Crew"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 128,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 129,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 130,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 131,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": true
+  },
+  {
+    "id": 132,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 133,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 134,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 135,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 136,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 137,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 138,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 139,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 140,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom",
+      "modulars": [
+        "Streets",
+        "Symbiote"
+      ],
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 141,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom",
+      "modulars": [
+        "Streets",
+        "Symbiote"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 142,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom Goblin",
+      "modulars": [
+        "Streets",
+        "Symbiote"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 143,
+    "heroes": [
+      {
+        "hero": "Cap America",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Green Goblin",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 144,
+    "heroes": [
+      {
+        "hero": "Strange",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Cap America",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Green Goblin",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 145,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Hulk",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Osborn",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 146,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 147,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 148,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Brotherhood"
+      ],
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 149,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Mr. Sinister",
+        "Shadowking"
+      ],
+      "standard-set": "II"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 150,
+    "heroes": [
+      {
+        "hero": "She Hulk",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Zero T."
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 151,
+    "heroes": [
+      {
+        "hero": "SP//DR",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Sinister 6",
+        "Iron Spider"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 152,
+    "heroes": [
+      {
+        "hero": "SP//DR",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Sinister 6",
+        "Iron Spider"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 153,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 154,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": [
+        "Crossfire",
+        "Streets",
+        "Bomb"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 155,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": [
+        "Sinister 6",
+        "Criminals",
+        "Emergency",
+        "Rhino"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 156,
+    "heroes": [
+      {
+        "hero": "Ms Marvel",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "She Hulk",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 157,
+    "heroes": [
+      {
+        "hero": "Cap Marvel",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 158,
+    "heroes": [
+      {
+        "hero": "Cap Marvel",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Rocket",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 159,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 160,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 161,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 162,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 163,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": [
+        "Hell",
+        "PowerStone"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 164,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 165,
+    "heroes": [
+      {
+        "hero": "Rocket",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Hell"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 166,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 167,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "no Kree Ship"
+      ]
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 168,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "no Kree Ship"
+      ]
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 169,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": [
+        "Titan Army"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 170,
+    "heroes": [
+      {
+        "hero": "Groot",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Rocket",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 171,
+    "heroes": [
+      {
+        "hero": "Cap Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "no Kree Ship"
+      ]
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 172,
+    "heroes": [
+      {
+        "hero": "Cap Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "no Kree Ship"
+      ]
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 173,
+    "heroes": [
+      {
+        "hero": "Cap Marvel",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "no Kree Ship"
+      ]
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 174,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": [
+        "Kree",
+        "YonRog"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 175,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Hell"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 176,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": [
+        "Frost Giants",
+        "Hell"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 177,
+    "heroes": [
+      {
+        "hero": "Spectrum",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Rocket",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": [
+        "Kree",
+        "YonRog"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 178,
+    "heroes": [
+      {
+        "hero": "Mercurio",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Ant Man",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 179,
+    "heroes": [
+      {
+        "hero": "Mercurio",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Ant Man",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 180,
+    "heroes": [
+      {
+        "hero": "Gambit",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Green Goblin",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 181,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Cap America",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Green Goblin",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 182,
+    "heroes": [
+      {
+        "hero": "Spider Ham",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Sp//dr",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 183,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Gambit",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 184,
+    "heroes": [
+      {
+        "hero": "Colosso",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Reavers"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 185,
+    "heroes": [
+      {
+        "hero": "Colosso",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 186,
+    "heroes": [
+      {
+        "hero": "Colosso",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 187,
+    "heroes": [
+      {
+        "hero": "Gambit",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 188,
+    "heroes": [
+      {
+        "hero": "Colosso",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 189,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 190,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 191,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Hydra Patrol"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 192,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Zero T."
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 193,
+    "heroes": [
+      {
+        "hero": "Colosso",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Zero T."
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 194,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Zero T."
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 195,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": [
+        "Juggernaut"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 196,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": [
+        "Juggernaut"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 197,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Emergency",
+        "Criminals"
+      ],
+      "standard-set": "II"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 198,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": [
+        "Emergency"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 199,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      },
+      {
+        "hero": "Gamora",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 200,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      },
+      {
+        "hero": "Rogue",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 201,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 202,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 203,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 204,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 205,
+    "heroes": [
+      {
+        "hero": "Star Lord",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 206,
+    "heroes": [
+      {
+        "hero": "Star Lord",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ebony Maw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 207,
+    "heroes": [
+      {
+        "hero": "Star Lord",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Master Mold",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 208,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "under-attack",
+        "armory"
+      ],
+      "standard-set": "II"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 209,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "under-attack",
+        "armory"
+      ],
+      "standard-set": "II"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 210,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Mystique"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 211,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Mystique"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 212,
+    "heroes": [
+      {
+        "hero": "Nova",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Iron Heart",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Dr. Strange",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 213,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Star Lord",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Mystique"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 214,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 215,
+    "heroes": [
+      {
+        "hero": "Ghost Spider",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Sinister 6",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 216,
+    "heroes": [
+      {
+        "hero": "Start Lord",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 217,
+    "heroes": [
+      {
+        "hero": "Start Lord",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 218,
+    "heroes": [
+      {
+        "hero": "Start Lord",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": [
+        "Milano"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 219,
+    "heroes": [
+      {
+        "hero": "Shadowcat",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": [
+        "Milano"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 220,
+    "heroes": [
+      {
+        "hero": "Vision",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 221,
+    "heroes": [
+      {
+        "hero": "Vision",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": [
+        "Infinity Stones"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 222,
+    "heroes": [
+      {
+        "hero": "Wasp",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Shadowcat",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 223,
+    "heroes": [
+      {
+        "hero": "Vision",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": [
+        "Ultron"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 224,
+    "heroes": [
+      {
+        "hero": "Gambit",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": [
+        "Ultron"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 225,
+    "heroes": [
+      {
+        "hero": "X23",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": [
+        "Ultron"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 226,
+    "heroes": [
+      {
+        "hero": "Angel",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Storm",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Magog",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 227,
+    "heroes": [
+      {
+        "hero": "X23",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 228,
+    "heroes": [
+      {
+        "hero": "X23",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 229,
+    "heroes": [
+      {
+        "hero": "X23",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": [
+        "Anachronauts"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 230,
+    "heroes": [
+      {
+        "hero": "Nebula",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Venom",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Kang"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 231,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom Goblin",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 232,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom Goblin",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 233,
+    "heroes": [
+      {
+        "hero": "Cable",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Ant Man",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders I",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 234,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Goblin Gear",
+        "Rhino"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 235,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": [
+        "Goblin Gear",
+        "Rhino"
+      ],
+      "standard-set": "II"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 236,
+    "heroes": [
+      {
+        "hero": "Psylocke",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Phoenix",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Juggernaut",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 237,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": [
+        "Kang"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 238,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Task Master",
+      "modulars": [
+        "Kang"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 239,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Ice Man",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 240,
+    "heroes": [
+      {
+        "hero": "Drax",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Dr. Strange",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 241,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Hawkeye",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Rhino",
+      "modulars": [
+        "Emergency"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 242,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Titan Army"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 243,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Titan Army"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 244,
+    "heroes": [
+      {
+        "hero": "Drax",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Thor",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Venom",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Cap. America",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 245,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Scarlet Witch",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 246,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 247,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Scarlet Witch",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 248,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      }
+    ],
+    "scenario": {
+      "villain": "Nebula",
+      "modulars": [
+        "Titan Army"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "Max Surge"
+      ]
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 249,
+    "heroes": [
+      {
+        "hero": "Dr Strange",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Groot",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Thanos",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 250,
+    "heroes": [
+      {
+        "hero": "Warlock",
+        "aspect": null
+      }
+    ],
+    "scenario": {
+      "villain": "Nebula",
+      "modulars": [
+        "Titan Army"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "Max Surge"
+      ]
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 251,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Bishop",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 252,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 253,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Horsemen",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 254,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 255,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 256,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 257,
+    "heroes": [
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 258,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 259,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 260,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 261,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 262,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 263,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Horsemen",
+      "modulars": [
+        "Dark Riders"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 264,
+    "heroes": [
+      {
+        "hero": "Cyclops",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 265,
+    "heroes": [
+      {
+        "hero": "Psylocke",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 266,
+    "heroes": [
+      {
+        "hero": "Angel",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Deadpool",
+        "aspect": "'Pool"
+      },
+      {
+        "hero": "Star Lord",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Iron Man",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 267,
+    "heroes": [
+      {
+        "hero": "Psylocke",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Bomb"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 268,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Bomb"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 269,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": [
+        "Bomb"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 270,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 271,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Mystique"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 272,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Magneto",
+      "modulars": [
+        "Mystique"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 273,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 274,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 275,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Killmonger"
+      ],
+      "standard-set": "I",
+      "notes": [
+        "Killmonger"
+      ]
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 276,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Killmonger",
+        "Living Laser"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 277,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Kang",
+      "modulars": [
+        "Anachronauts"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 278,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "'Pool"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mojo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 279,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 280,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 281,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 282,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Brotherhood"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 283,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": [
+        "Brotherhood"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 284,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 285,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Brotherhood",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 286,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": [
+        "Weapon Master"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 287,
+    "heroes": [
+      {
+        "hero": "Jubilee",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Iceman",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 288,
+    "heroes": [
+      {
+        "hero": "Jubilee",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Rocket",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 289,
+    "heroes": [
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Red Skull",
+      "modulars": [
+        "Weapon Master"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 290,
+    "heroes": [
+      {
+        "hero": "Bishop",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 291,
+    "heroes": [
+      {
+        "hero": "Bishop",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Black Panther",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 292,
+    "heroes": [
+      {
+        "hero": "Bishop",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 293,
+    "heroes": [
+      {
+        "hero": "Spiderman",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Storm",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 294,
+    "heroes": [
+      {
+        "hero": "Domino",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 295,
+    "heroes": [
+      {
+        "hero": "Domino",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 296,
+    "heroes": [
+      {
+        "hero": "X23",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 297,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 298,
+    "heroes": [
+      {
+        "hero": "Wolverine",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "X23",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Horsemen",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 299,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 300,
+    "heroes": [
+      {
+        "hero": "Spiderman (MM)",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Crossbones",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 301,
+    "heroes": [
+      {
+        "hero": "Iron Heart",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Black Panther",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Breaking Crew",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 302,
+    "heroes": [
+      {
+        "hero": "Domino",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders I",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 303,
+    "heroes": [
+      {
+        "hero": "Domino",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders I",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 304,
+    "heroes": [
+      {
+        "hero": "Domino",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 305,
+    "heroes": [
+      {
+        "hero": "Domino",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 306,
+    "heroes": [
+      {
+        "hero": "Cable",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 307,
+    "heroes": [
+      {
+        "hero": "Valkyrie",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 308,
+    "heroes": [
+      {
+        "hero": "Valkyrie",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 309,
+    "heroes": [
+      {
+        "hero": "Valkyrie",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 310,
+    "heroes": [
+      {
+        "hero": "Valkyrie",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 311,
+    "heroes": [
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "She Hulk",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": [
+        "infinites"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 312,
+    "heroes": [
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": [
+        "infinites"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 313,
+    "heroes": [
+      {
+        "hero": "Nova",
+        "aspect": "Basic"
+      },
+      {
+        "hero": "Quicksilver",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Absorbing",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 314,
+    "heroes": [
+      {
+        "hero": "Jubilee",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": [
+        "Arcade"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 315,
+    "heroes": [
+      {
+        "hero": "Jubilee",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 316,
+    "heroes": [
+      {
+        "hero": "Nova",
+        "aspect": "Basic"
+      },
+      {
+        "hero": "Quicksilver",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Osborn",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 316,
+    "heroes": [
+      {
+        "hero": "Nova",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Quicksilver",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Breaking Crew",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 317,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "'Pool"
+      }
+    ],
+    "scenario": {
+      "villain": "Dark Beast",
+      "modulars": [
+        "infinites"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 318,
+    "heroes": [
+      {
+        "hero": "Gamora",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Magog",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 319,
+    "heroes": [
+      {
+        "hero": "Captain America",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Bishop",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Shadowking",
+        "Sauron"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 320,
+    "heroes": [
+      {
+        "hero": "Captain America",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Bishop",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": [
+        "Sauron"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 321,
+    "heroes": [
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Magog",
+      "modulars": [
+        "Cracy Bang"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 322,
+    "heroes": [
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": [
+        "Cracy Bang"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 323,
+    "heroes": [
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": [
+        "Cracy Bang"
+      ],
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 324,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": [
+        "Cracy Bang"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 325,
+    "heroes": [
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Stryfe",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 326,
+    "heroes": [
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Stryfe",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 327,
+    "heroes": [
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Stryfe",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 328,
+    "heroes": [
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Stryfe",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 329,
+    "heroes": [
+      {
+        "hero": "Ice Man",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom Goblin",
+      "modulars": [
+        "Arcade"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 330,
+    "heroes": [
+      {
+        "hero": "Gambit",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 331,
+    "heroes": [
+      {
+        "hero": "Gambit",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 332,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 333,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": [
+        "Military Arsenal"
+      ],
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 334,
+    "heroes": [
+      {
+        "hero": "Hawkeye",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Night Crawler",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": [
+        "Military Arsenal"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 335,
+    "heroes": [
+      {
+        "hero": "Rocket Racoon",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Phoenix",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Spiral",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 336,
+    "heroes": [
+      {
+        "hero": "Psylocke",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Mojo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 337,
+    "heroes": [
+      {
+        "hero": "Psylocke",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Horsemen",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 338,
+    "heroes": [
+      {
+        "hero": "Psylocke",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Apocalypsis",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 339,
+    "heroes": [
+      {
+        "hero": "Maria Hill",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 340,
+    "heroes": [
+      {
+        "hero": "Maria Hill",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 341,
+    "heroes": [
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Batroc",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 342,
+    "heroes": [
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Batroc",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 343,
+    "heroes": [
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      },
+      {
+        "hero": "Maria Hill",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 344,
+    "heroes": [
+      {
+        "hero": "Maria Hill",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "MODOK",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 345,
+    "heroes": [
+      {
+        "hero": "Maria Hill",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": [
+        "Match IV",
+        "Moonstone"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 346,
+    "heroes": [
+      {
+        "hero": "Maria Hill",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": [
+        "Match IV",
+        "Moonstone"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 347,
+    "heroes": [
+      {
+        "hero": "Nebula",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Hulk",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": [
+        "Inheritors"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 348,
+    "heroes": [
+      {
+        "hero": "Magneto",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Rogue",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 349,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "MODOK",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 350,
+    "heroes": [
+      {
+        "hero": "War Machine",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Zemo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 351,
+    "heroes": [
+      {
+        "hero": "Kitty",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Zemo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 352,
+    "heroes": [
+      {
+        "hero": "Kitty",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Zemo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 353,
+    "heroes": [
+      {
+        "hero": "Kitty",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Zemo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 354,
+    "heroes": [
+      {
+        "hero": "Kitty",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Zemo",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 355,
+    "heroes": [
+      {
+        "hero": "Ice Man",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Cyclops",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Green Goblin",
+      "modulars": [
+        "Hellfire Club"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 356,
+    "heroes": [
+      {
+        "hero": "Ice Man",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Cyclops",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Green Goblin",
+      "modulars": [
+        "Hellfire Club"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 357,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": true
+  },
+  {
+    "id": 358,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 359,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Juggernaut",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 360,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": [
+        "Tom"
+      ],
+      "standard-set": "III"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 361,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": [
+        "Tom"
+      ],
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 362,
+    "heroes": [
+      {
+        "hero": "Deadpool",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Sabertooth",
+      "modulars": [
+        "Tom"
+      ],
+      "standard-set": "III"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 363,
+    "heroes": [
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 364,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 365,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": [
+        "Widow",
+        "Match IV"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 366,
+    "heroes": [
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": [
+        "Moonstone",
+        "Songbird",
+        "Viper"
+      ],
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 367,
+    "heroes": [
+      {
+        "hero": "Spider Woman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 368,
+    "heroes": [
+      {
+        "hero": "Sp//dr",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": [
+        "Sinister 6"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 369,
+    "heroes": [
+      {
+        "hero": "Sp//dr",
+        "aspect": "Basic"
+      }
+    ],
+    "scenario": {
+      "villain": "Batroc",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 370,
+    "heroes": [
+      {
+        "hero": "Sp//dr",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": [
+        "Batroc",
+        "Batroc Crew",
+        "Match IV"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": true
+  },
+  {
+    "id": 371,
+    "heroes": [
+      {
+        "hero": "Winter Soldier",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Widow",
+      "modulars": [
+        "Blizzard"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 372,
+    "heroes": [
+      {
+        "hero": "Winter Soldier",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Wrecker",
+      "modulars": [
+        "Blizzard"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 373,
+    "heroes": [
+      {
+        "hero": "Winter Soldier",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Wrecker",
+      "modulars": [
+        "Blizzard"
+      ],
+      "standard-set": "II"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 374,
+    "heroes": [
+      {
+        "hero": "Winter Soldier",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Breaking Crew",
+      "modulars": [
+        "Crossbones",
+        "Bomb",
+        "Emergency",
+        "Streets"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 375,
+    "heroes": [
+      {
+        "hero": "Black Widow",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Breaking Crew",
+      "modulars": [
+        "Crossbones",
+        "Bomb",
+        "Emergency",
+        "Streets"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 376,
+    "heroes": [
+      {
+        "hero": "Silk",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Nick Fury",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": [
+        "Atlas",
+        "Joystick",
+        "Techno"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 377,
+    "heroes": [
+      {
+        "hero": "Venom",
+        "aspect": "Aggression"
+      },
+      {
+        "hero": "Rocket Racoon",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Collector II",
+      "modulars": [
+        "Badoon"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 378,
+    "heroes": [
+      {
+        "hero": "Capitan America",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Winter Soldier",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Zola",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 379,
+    "heroes": [
+      {
+        "hero": "Suri",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom",
+      "modulars": [
+        "Joystick"
+      ],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 380,
+    "heroes": [
+      {
+        "hero": "Suri",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Venom",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 381,
+    "heroes": [
+      {
+        "hero": "Suri",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Hellfire Club",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 382,
+    "heroes": [
+      {
+        "hero": "Suri",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Hellfire Club",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 383,
+    "heroes": [
+      {
+        "hero": "Suri",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Mysterio",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 384,
+    "heroes": [
+      {
+        "hero": "Dr. Strange",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Star Lord",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ronan",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 385,
+    "heroes": [
+      {
+        "hero": "Magneto",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 386,
+    "heroes": [
+      {
+        "hero": "Magneto",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 387,
+    "heroes": [
+      {
+        "hero": "Magneto",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "En Sabah Nur",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 388,
+    "heroes": [
+      {
+        "hero": "Magneto",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 389,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Unus",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 390,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": [
+        "infinites"
+      ],
+      "standard-set": "III"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 391,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": [
+        "infinites"
+      ],
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 392,
+    "heroes": [
+      {
+        "hero": "Magik",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Horsemen",
+      "modulars": null,
+      "standard-set": "III"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 393,
+    "heroes": [
+      {
+        "hero": "Wonderman",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Hercules",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Vision",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 394,
+    "heroes": [
+      {
+        "hero": "Nebula",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Badoon",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 395,
+    "heroes": [
+      {
+        "hero": "Nebula",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Mr. Sinister",
+      "modulars": [
+        "infinites"
+      ],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 396,
+    "heroes": [
+      {
+        "hero": "Silk",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Spiderman",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "The Hood",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 397,
+    "heroes": [
+      {
+        "hero": "Iceman",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Rogue",
+        "aspect": "Protection"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": [
+        "Greycrow"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 398,
+    "heroes": [
+      {
+        "hero": "Iceman",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Rogue",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Marauders II",
+      "modulars": [
+        "Harpoon"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 399,
+    "heroes": [
+      {
+        "hero": "Vision",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Klaw",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  }
+]
