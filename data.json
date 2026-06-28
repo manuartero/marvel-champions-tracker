@@ -5804,26 +5804,6 @@
     "campaign": true
   },
   {
-    "id": 316,
-    "heroes": [
-      {
-        "hero": "Nova",
-        "aspect": "Protection"
-      },
-      {
-        "hero": "Quicksilver",
-        "aspect": "Leadership"
-      }
-    ],
-    "scenario": {
-      "villain": "Wrecking Crew",
-      "modulars": null,
-      "standard-set": "EXPERT"
-    },
-    "result": "WIN",
-    "campaign": true
-  },
-  {
     "id": 317,
     "heroes": [
       {
@@ -7320,5 +7300,48 @@
     },
     "result": "WIN",
     "campaign": false
+  },
+  {
+    "id": 400,
+    "heroes": [
+      {
+        "hero": "Thor",
+        "aspect": "Leadership"
+      },
+      {
+        "hero": "Hercules",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Hela",
+      "modulars": [
+        "Terror",
+        "Fantasy"
+      ],
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 401,
+    "heroes": [
+      {
+        "hero": "Nova",
+        "aspect": "Protection"
+      },
+      {
+        "hero": "Quicksilver",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Wrecking Crew",
+      "modulars": null,
+      "standard-set": "EXPERT"
+    },
+    "result": "WIN",
+    "campaign": true
   }
 ]
