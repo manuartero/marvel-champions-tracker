@@ -1,17 +1,17 @@
-import { Fragment, useEffect, useMemo, useState } from 'react';
+import {
+  Fragment,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import { FilterBar } from 'src/filters/filter-bar.component';
 import { HeroCard } from 'src/heroes/hero-card.component';
 import { HeroDetail } from 'src/heroes/hero-detail.component';
 import { computeStats } from 'src/heroes/hero.model';
 import type { Aspect, StandardSet, StatsFilter } from 'src/heroes/hero.model';
 import styles from './app.module.css';
-
-function getGridColumns(): number {
-  // Mirrors CSS: repeat(auto-fill, minmax(155px, 1fr)) gap 10px
-  // Container: max-width 1280px, padding 1.5rem each side (≈24px at 16px base)
-  const px = Math.min(window.innerWidth, 1280) - 48;
-  return Math.max(1, Math.floor((px + 10) / 165));
-}
 
 const EMPTY_FILTER: StatsFilter = { aspect: null, standardSet: null };
 
@@ -27,7 +27,8 @@ function Stat({ label, value }: { label: string; value: string | number }) {
 export default function App() {
   const [filter, setFilter] = useState<StatsFilter>(EMPTY_FILTER);
   const [selectedHero, setSelectedHero] = useState<string | null>(null);
-  const [columns, setColumns] = useState(() => getGridColumns());
+  const [columns, setColumns] = useState(1);
+  const gridObserver = useRef<ResizeObserver | null>(null);
 
   const { heroStats, totalGames, totalGameWins } = useMemo(
     () => computeStats(filter),
@@ -49,13 +50,16 @@ export default function App() {
         )
       : -1;
 
-  // Track window width for column count
-  useEffect(() => {
-    function handleResize() {
-      setColumns(getGridColumns());
-    }
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
+  const gridRef = useCallback((node: HTMLElement | null) => {
+    gridObserver.current?.disconnect();
+    if (!node) return;
+    gridObserver.current = new ResizeObserver(() => {
+      const count = getComputedStyle(node)
+        .gridTemplateColumns.split(' ')
+        .filter(Boolean).length;
+      if (count > 0) setColumns(count);
+    });
+    gridObserver.current.observe(node);
   }, []);
 
   // Escape closes the detail panel (only active while a panel is open)
@@ -107,7 +111,7 @@ export default function App() {
         onClear={clearFilter}
       />
       {heroStats.length > 0 ? (
-        <main className={styles.grid}>
+        <main ref={gridRef} className={styles.grid}>
           {heroStats.map((hero, idx) => (
             <Fragment key={hero.name}>
               <HeroCard

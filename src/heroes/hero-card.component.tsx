@@ -1,15 +1,7 @@
 import { useState } from 'react';
 import styles from './hero-card.module.css';
+import { ASPECT_SHORT_LABEL, winRateColor } from './hero.model';
 import type { Aspect, HeroStats } from './hero.model';
-
-const ASPECT_LABEL: Record<Aspect, string> = {
-  Aggression: 'AGG',
-  Justice: 'JST',
-  Leadership: 'LDR',
-  Protection: 'PRO',
-  "'Pool": 'POOL',
-  Basic: 'BSC',
-};
 
 const ASPECT_CLASS: Record<Aspect, string> = {
   Aggression: styles.aggression,
@@ -19,12 +11,6 @@ const ASPECT_CLASS: Record<Aspect, string> = {
   "'Pool": styles.pool,
   Basic: styles.basic,
 };
-
-function barColor(winRate: number): string {
-  if (winRate >= 0.6) return 'var(--win-good)';
-  if (winRate >= 0.4) return 'var(--win-mid)';
-  return 'var(--win-bad)';
-}
 
 type Props = Omit<HeroStats, 'wins'> & {
   onSelect: () => void;
@@ -93,7 +79,7 @@ export function HeroCard({
               style={
                 {
                   width: `${pct}%`,
-                  '--bar-color': barColor(displayedWinRate),
+                  '--bar-color': winRateColor(displayedWinRate),
                 } as React.CSSProperties
               }
             />
@@ -120,7 +106,7 @@ export function HeroCard({
                 .filter(Boolean)
                 .join(' ')}
             >
-              {ASPECT_LABEL[aspect]}
+              {ASPECT_SHORT_LABEL[aspect]}
             </button>
           );
         })}

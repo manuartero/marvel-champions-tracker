@@ -43,6 +43,39 @@ export const ASPECT_ORDER: Aspect[] = [
 
 export const STANDARD_SET_ORDER: StandardSet[] = ['I', 'II', 'III', 'EXPERT'];
 
+export const ASPECT_LABEL: Record<Aspect, string> = {
+  Aggression: 'Aggression',
+  Justice: 'Justice',
+  Leadership: 'Leadership',
+  Protection: 'Protection',
+  "'Pool": 'Deadpool',
+  Basic: 'Basic',
+};
+
+export const ASPECT_SHORT_LABEL: Record<Aspect, string> = {
+  Aggression: 'AGG',
+  Justice: 'JST',
+  Leadership: 'LDR',
+  Protection: 'PRO',
+  "'Pool": 'POOL',
+  Basic: 'BSC',
+};
+
+export const ASPECT_COLOR: Record<Aspect, string> = {
+  Aggression: 'var(--aspect-aggression)',
+  Justice: 'var(--aspect-justice)',
+  Leadership: 'var(--aspect-leadership)',
+  Protection: 'var(--aspect-protection)',
+  "'Pool": 'var(--aspect-pool)',
+  Basic: 'var(--aspect-basic)',
+};
+
+export function winRateColor(winRate: number): string {
+  if (winRate >= 0.6) return 'var(--win-good)';
+  if (winRate >= 0.4) return 'var(--win-mid)';
+  return 'var(--win-bad)';
+}
+
 function toSlug(name: string): string {
   if (name === 'SP//dr') return 'spdr';
   return name

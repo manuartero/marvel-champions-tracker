@@ -1,24 +1,10 @@
-import { ASPECT_ORDER } from 'src/heroes/hero.model';
-import type { Aspect, HeroAspectStats } from 'src/heroes/hero.model';
+import {
+  ASPECT_COLOR,
+  ASPECT_LABEL,
+  ASPECT_ORDER,
+} from 'src/heroes/hero.model';
+import type { HeroAspectStats } from 'src/heroes/hero.model';
 import styles from './aspect-chart.module.css';
-
-const ASPECT_LABEL: Record<Aspect, string> = {
-  Aggression: 'Aggression',
-  Justice: 'Justice',
-  Leadership: 'Leadership',
-  Protection: 'Protection',
-  "'Pool": 'Deadpool',
-  Basic: 'Basic',
-};
-
-const ASPECT_COLOR: Record<Aspect, string> = {
-  Aggression: 'var(--aspect-aggression)',
-  Justice: 'var(--aspect-justice)',
-  Leadership: 'var(--aspect-leadership)',
-  Protection: 'var(--aspect-protection)',
-  "'Pool": 'var(--aspect-pool)',
-  Basic: 'var(--aspect-basic)',
-};
 
 type Props = {
   aspectStats: HeroAspectStats;

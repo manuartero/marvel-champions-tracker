@@ -1,15 +1,10 @@
-import { ASPECT_ORDER, STANDARD_SET_ORDER } from 'src/heroes/hero.model';
+import {
+  ASPECT_LABEL,
+  ASPECT_ORDER,
+  STANDARD_SET_ORDER,
+} from 'src/heroes/hero.model';
 import type { Aspect, StandardSet, StatsFilter } from 'src/heroes/hero.model';
 import styles from './filter-bar.module.css';
-
-const ASPECT_LABEL: Record<Aspect, string> = {
-  Aggression: 'Aggression',
-  Justice: 'Justice',
-  Leadership: 'Leadership',
-  Protection: 'Protection',
-  "'Pool": 'Deadpool',
-  Basic: 'Basic',
-};
 
 const ASPECT_CLASS: Record<Aspect, string> = {
   Aggression: styles.aggression,

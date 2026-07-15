@@ -1,12 +1,7 @@
 import { useState } from 'react';
+import { winRateColor } from 'src/heroes/hero.model';
 import styles from './rogues-gallery.module.css';
 import type { VillainStats } from './villain.model';
-
-function barColor(winRate: number): string {
-  if (winRate >= 0.6) return 'var(--win-good)';
-  if (winRate >= 0.4) return 'var(--win-mid)';
-  return 'var(--win-bad)';
-}
 
 type MugshotProps = {
   villain: VillainStats;
@@ -17,7 +12,7 @@ function VillainMugshot({ villain, isNemesis }: MugshotProps) {
   const [imgFailed, setImgFailed] = useState(false);
   const src = `${import.meta.env.BASE_URL}images/villains/${villain.imageSlug}.png`;
   const pct = Math.round(villain.winRate * 100);
-  const color = barColor(villain.winRate);
+  const color = winRateColor(villain.winRate);
   const losses = villain.plays - villain.wins;
 
   return (
