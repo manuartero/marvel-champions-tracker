@@ -28,15 +28,17 @@ export function HeroCard({
   isSelected,
 }: Props) {
   const [activeAspect, setActiveAspect] = useState<Aspect | null>(null);
+  const selectedAspect =
+    activeAspect !== null && aspects.includes(activeAspect)
+      ? activeAspect
+      : null;
 
-  const displayedPlays = activeAspect
-    ? (aspectStats[activeAspect]?.plays ?? 0)
-    : plays;
-  const displayedWinRate = activeAspect
-    ? (() => {
-        const s = aspectStats[activeAspect];
-        return s && s.plays > 0 ? s.wins / s.plays : 0;
-      })()
+  const selectedAspectStats = selectedAspect
+    ? aspectStats[selectedAspect]
+    : undefined;
+  const displayedPlays = selectedAspectStats?.plays ?? plays;
+  const displayedWinRate = selectedAspectStats
+    ? selectedAspectStats.wins / (selectedAspectStats.plays || 1)
     : winRate;
 
   const pct = Math.round(displayedWinRate * 100);
@@ -88,8 +90,8 @@ export function HeroCard({
       </button>
       <div className={styles.aspects}>
         {aspects.map((aspect) => {
-          const isActive = activeAspect === aspect;
-          const isDimmed = activeAspect !== null && !isActive;
+          const isActive = selectedAspect === aspect;
+          const isDimmed = selectedAspect !== null && !isActive;
           return (
             <button
               key={aspect}

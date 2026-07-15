@@ -37,7 +37,7 @@ importers:
         specifier: 6.3.0
         version: 6.3.0
       jsdom:
-        specifier: ^29.1.1
+        specifier: 29.1.1
         version: 29.1.1
       typescript:
         specifier: 5.8.3
