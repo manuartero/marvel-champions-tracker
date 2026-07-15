@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import styles from './hero-card.module.css';
 import type { Aspect, HeroStats } from './hero.model';
 
@@ -20,10 +21,15 @@ const ASPECT_CLASS: Record<Aspect, string> = {
 };
 
 function barColor(winRate: number): string {
-  if (winRate >= 0.6) return '#388e3c';
-  if (winRate >= 0.4) return '#f57c00';
-  return '#c62828';
+  if (winRate >= 0.6) return 'var(--win-good)';
+  if (winRate >= 0.4) return 'var(--win-mid)';
+  return 'var(--win-bad)';
 }
+
+type Props = Omit<HeroStats, 'wins'> & {
+  onSelect: () => void;
+  isSelected: boolean;
+};
 
 export function HeroCard({
   name,
@@ -31,47 +37,93 @@ export function HeroCard({
   plays,
   winRate,
   aspects,
-}: Omit<HeroStats, 'wins'>) {
-  const pct = Math.round(winRate * 100);
+  aspectStats,
+  onSelect,
+  isSelected,
+}: Props) {
+  const [activeAspect, setActiveAspect] = useState<Aspect | null>(null);
+
+  const displayedPlays = activeAspect
+    ? (aspectStats[activeAspect]?.plays ?? 0)
+    : plays;
+  const displayedWinRate = activeAspect
+    ? (() => {
+        const s = aspectStats[activeAspect];
+        return s && s.plays > 0 ? s.wins / s.plays : 0;
+      })()
+    : winRate;
+
+  const pct = Math.round(displayedWinRate * 100);
+
+  function handleAspectClick(aspect: Aspect) {
+    setActiveAspect((prev) => (prev === aspect ? null : aspect));
+  }
 
   return (
-    <article className={styles.card}>
-      <div className={styles.portrait}>
-        <img
-          src={`${import.meta.env.BASE_URL}images/heroes/${imageSlug}.png`}
-          alt={name}
-          width={300}
-          height={300}
-          loading="lazy"
-        />
-      </div>
-      <div className={styles.info}>
-        <h2 className={styles.name}>{name}</h2>
-        <div className={styles.meta}>
-          <span>{plays} plays</span>
-          <span className={styles.winPct}>{pct}%</span>
-        </div>
-        <div className={styles.bar}>
-          <div
-            className={styles.barFill}
-            style={
-              {
-                width: `${pct}%`,
-                '--bar-color': barColor(winRate),
-              } as React.CSSProperties
-            }
+    <article
+      className={[styles.card, isSelected ? styles.cardSelected : '']
+        .filter(Boolean)
+        .join(' ')}
+    >
+      <button
+        type="button"
+        className={styles.selectArea}
+        aria-pressed={isSelected}
+        aria-label={`View ${name} details`}
+        onClick={onSelect}
+      >
+        <div className={styles.portrait}>
+          <img
+            src={`${import.meta.env.BASE_URL}images/heroes/${imageSlug}.png`}
+            alt={name}
+            width={300}
+            height={300}
+            loading="lazy"
           />
         </div>
-        <div className={styles.aspects}>
-          {aspects.map((aspect) => (
-            <span
+        <div className={styles.info}>
+          <h2 className={styles.name}>{name}</h2>
+          <div className={styles.meta}>
+            <span>{displayedPlays} plays</span>
+            <span className={styles.winPct}>{pct}%</span>
+          </div>
+          <div className={styles.bar}>
+            <div
+              className={styles.barFill}
+              style={
+                {
+                  width: `${pct}%`,
+                  '--bar-color': barColor(displayedWinRate),
+                } as React.CSSProperties
+              }
+            />
+          </div>
+        </div>
+      </button>
+      <div className={styles.aspects}>
+        {aspects.map((aspect) => {
+          const isActive = activeAspect === aspect;
+          const isDimmed = activeAspect !== null && !isActive;
+          return (
+            <button
               key={aspect}
-              className={`${styles.badge} ${ASPECT_CLASS[aspect]}`}
+              type="button"
+              aria-pressed={isActive}
+              aria-label={`Filter by ${aspect}`}
+              onClick={() => handleAspectClick(aspect)}
+              className={[
+                styles.badge,
+                ASPECT_CLASS[aspect],
+                isActive ? styles.badgeActive : '',
+                isDimmed ? styles.badgeDimmed : '',
+              ]
+                .filter(Boolean)
+                .join(' ')}
             >
               {ASPECT_LABEL[aspect]}
-            </span>
-          ))}
-        </div>
+            </button>
+          );
+        })}
       </div>
     </article>
   );

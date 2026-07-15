@@ -149,9 +149,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Hydra Legion"
-      ],
+      "modulars": ["Hydra Legion"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -183,9 +181,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Hydra Legion"
-      ],
+      "modulars": ["Hydra Legion"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -205,9 +201,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "M.O.D.O.K."
-      ],
+      "modulars": ["M.O.D.O.K."],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -631,9 +625,7 @@
     ],
     "scenario": {
       "villain": "Baron Zemo",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -649,9 +641,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Symbiote"
-      ],
+      "modulars": ["Symbiote"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -667,9 +657,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Symbiote"
-      ],
+      "modulars": ["Symbiote"],
       "standard-set": "EXPERT"
     },
     "result": "WIN",
@@ -701,10 +689,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Crossfire",
-        "Streets"
-      ],
+      "modulars": ["Crossfire", "Streets"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -764,9 +749,7 @@
     ],
     "scenario": {
       "villain": "Absorbing Man",
-      "modulars": [
-        "Break. Crew"
-      ],
+      "modulars": ["Break. Crew"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -786,10 +769,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Emergency",
-        "Hawkeye"
-      ],
+      "modulars": ["Emergency", "Hawkeye"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -809,9 +789,7 @@
     ],
     "scenario": {
       "villain": "Mysterio",
-      "modulars": [
-        "Beasts"
-      ],
+      "modulars": ["Beasts"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -827,9 +805,7 @@
     ],
     "scenario": {
       "villain": "Mysterio",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -845,9 +821,7 @@
     ],
     "scenario": {
       "villain": "Sandman",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1027,9 +1001,7 @@
     ],
     "scenario": {
       "villain": "Absorbing Man",
-      "modulars": [
-        "Break. Crew"
-      ],
+      "modulars": ["Break. Crew"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1129,9 +1101,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1313,9 +1283,7 @@
       "villain": "Nebula",
       "modulars": null,
       "standard-set": "I",
-      "notes": [
-        "no tech. surge"
-      ]
+      "notes": ["no tech. surge"]
     },
     "result": "WIN",
     "campaign": true
@@ -1350,9 +1318,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1368,9 +1334,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1390,9 +1354,7 @@
     ],
     "scenario": {
       "villain": "Taskmaster",
-      "modulars": [
-        "Hydra Assault"
-      ],
+      "modulars": ["Hydra Assault"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1688,9 +1650,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1710,9 +1670,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1732,9 +1690,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Criminals"
-      ],
+      "modulars": ["Criminals"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1750,9 +1706,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Centinels"
-      ],
+      "modulars": ["Centinels"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1768,9 +1722,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Centinels"
-      ],
+      "modulars": ["Centinels"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1786,9 +1738,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Centinels"
-      ],
+      "modulars": ["Centinels"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1820,9 +1770,7 @@
     ],
     "scenario": {
       "villain": "Badoon",
-      "modulars": [
-        "Kree"
-      ],
+      "modulars": ["Kree"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1862,9 +1810,7 @@
     ],
     "scenario": {
       "villain": "Master Mold",
-      "modulars": [
-        "Milano"
-      ],
+      "modulars": ["Milano"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1880,9 +1826,7 @@
     ],
     "scenario": {
       "villain": "Master Mold",
-      "modulars": [
-        "Milano"
-      ],
+      "modulars": ["Milano"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1898,9 +1842,7 @@
     ],
     "scenario": {
       "villain": "Nebula",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1916,9 +1858,7 @@
     ],
     "scenario": {
       "villain": "Nebula",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1934,9 +1874,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Osborn Tech"
-      ],
+      "modulars": ["Osborn Tech"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -1952,10 +1890,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Osborn Tech",
-        "Symbiote"
-      ],
+      "modulars": ["Osborn Tech", "Symbiote"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1971,10 +1906,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Osborn Tech",
-        "Symbiote"
-      ],
+      "modulars": ["Osborn Tech", "Symbiote"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -1990,9 +1922,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Osborn Tech"
-      ],
+      "modulars": ["Osborn Tech"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2008,9 +1938,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Osborn Tech"
-      ],
+      "modulars": ["Osborn Tech"],
       "standard-set": "I"
     },
     "result": "UNRESOLVED",
@@ -2074,9 +2002,7 @@
     ],
     "scenario": {
       "villain": "Sabretooth",
-      "modulars": [
-        "Bomb"
-      ],
+      "modulars": ["Bomb"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -2092,9 +2018,7 @@
     ],
     "scenario": {
       "villain": "Sabretooth",
-      "modulars": [
-        "Bomb"
-      ],
+      "modulars": ["Bomb"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2110,9 +2034,7 @@
     ],
     "scenario": {
       "villain": "Sabretooth",
-      "modulars": [
-        "White Queen"
-      ],
+      "modulars": ["White Queen"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2128,9 +2050,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "L. DeathStrike"
-      ],
+      "modulars": ["L. DeathStrike"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2146,9 +2066,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "L. DeathStrike"
-      ],
+      "modulars": ["L. DeathStrike"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2164,9 +2082,7 @@
     ],
     "scenario": {
       "villain": "Sandman",
-      "modulars": [
-        "Brotherhood"
-      ],
+      "modulars": ["Brotherhood"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -2182,9 +2098,7 @@
     ],
     "scenario": {
       "villain": "Sandman",
-      "modulars": [
-        "Brotherhood"
-      ],
+      "modulars": ["Brotherhood"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2232,9 +2146,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Rhino"
-      ],
+      "modulars": ["Rhino"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2250,9 +2162,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Milano"
-      ],
+      "modulars": ["Milano"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -2268,9 +2178,7 @@
     ],
     "scenario": {
       "villain": "Sentinels",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -2286,9 +2194,7 @@
     ],
     "scenario": {
       "villain": "Sentinels",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -2304,9 +2210,7 @@
     ],
     "scenario": {
       "villain": "Sentinels",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2322,9 +2226,7 @@
     ],
     "scenario": {
       "villain": "Absorbing Man",
-      "modulars": [
-        "Break. Crew"
-      ],
+      "modulars": ["Break. Crew"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2340,9 +2242,7 @@
     ],
     "scenario": {
       "villain": "Absorbing Man",
-      "modulars": [
-        "Break. Crew"
-      ],
+      "modulars": ["Break. Crew"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2550,10 +2450,7 @@
     ],
     "scenario": {
       "villain": "Venom",
-      "modulars": [
-        "Streets",
-        "Symbiote"
-      ],
+      "modulars": ["Streets", "Symbiote"],
       "standard-set": "I"
     },
     "result": "UNRESOLVED",
@@ -2569,10 +2466,7 @@
     ],
     "scenario": {
       "villain": "Venom",
-      "modulars": [
-        "Streets",
-        "Symbiote"
-      ],
+      "modulars": ["Streets", "Symbiote"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2588,10 +2482,7 @@
     ],
     "scenario": {
       "villain": "Venom Goblin",
-      "modulars": [
-        "Streets",
-        "Symbiote"
-      ],
+      "modulars": ["Streets", "Symbiote"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2699,9 +2590,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Brotherhood"
-      ],
+      "modulars": ["Brotherhood"],
       "standard-set": "I"
     },
     "result": "UNRESOLVED",
@@ -2717,10 +2606,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Mr. Sinister",
-        "Shadowking"
-      ],
+      "modulars": ["Mr. Sinister", "Shadowking"],
       "standard-set": "II"
     },
     "result": "WIN",
@@ -2736,9 +2622,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Zero T."
-      ],
+      "modulars": ["Zero T."],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -2754,10 +2638,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Sinister 6",
-        "Iron Spider"
-      ],
+      "modulars": ["Sinister 6", "Iron Spider"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2773,10 +2654,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Sinister 6",
-        "Iron Spider"
-      ],
+      "modulars": ["Sinister 6", "Iron Spider"],
       "standard-set": "EXPERT"
     },
     "result": "WIN",
@@ -2812,11 +2690,7 @@
     ],
     "scenario": {
       "villain": "The Hood",
-      "modulars": [
-        "Crossfire",
-        "Streets",
-        "Bomb"
-      ],
+      "modulars": ["Crossfire", "Streets", "Bomb"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2832,12 +2706,7 @@
     ],
     "scenario": {
       "villain": "The Hood",
-      "modulars": [
-        "Sinister 6",
-        "Criminals",
-        "Emergency",
-        "Rhino"
-      ],
+      "modulars": ["Sinister 6", "Criminals", "Emergency", "Rhino"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -2977,10 +2846,7 @@
     ],
     "scenario": {
       "villain": "Collector II",
-      "modulars": [
-        "Hell",
-        "PowerStone"
-      ],
+      "modulars": ["Hell", "PowerStone"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3012,9 +2878,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Hell"
-      ],
+      "modulars": ["Hell"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3046,13 +2910,9 @@
     ],
     "scenario": {
       "villain": "Ronan",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I",
-      "notes": [
-        "no Kree Ship"
-      ]
+      "notes": ["no Kree Ship"]
     },
     "result": "DEFEAT",
     "campaign": false
@@ -3067,13 +2927,9 @@
     ],
     "scenario": {
       "villain": "Ronan",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I",
-      "notes": [
-        "no Kree Ship"
-      ]
+      "notes": ["no Kree Ship"]
     },
     "result": "UNRESOLVED",
     "campaign": false
@@ -3088,9 +2944,7 @@
     ],
     "scenario": {
       "villain": "Badoon",
-      "modulars": [
-        "Titan Army"
-      ],
+      "modulars": ["Titan Army"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3110,9 +2964,7 @@
     ],
     "scenario": {
       "villain": "Collector II",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3128,13 +2980,9 @@
     ],
     "scenario": {
       "villain": "Ronan",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I",
-      "notes": [
-        "no Kree Ship"
-      ]
+      "notes": ["no Kree Ship"]
     },
     "result": "DEFEAT",
     "campaign": false
@@ -3149,13 +2997,9 @@
     ],
     "scenario": {
       "villain": "Ronan",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I",
-      "notes": [
-        "no Kree Ship"
-      ]
+      "notes": ["no Kree Ship"]
     },
     "result": "DEFEAT",
     "campaign": false
@@ -3170,13 +3014,9 @@
     ],
     "scenario": {
       "villain": "Ronan",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I",
-      "notes": [
-        "no Kree Ship"
-      ]
+      "notes": ["no Kree Ship"]
     },
     "result": "WIN",
     "campaign": false
@@ -3191,10 +3031,7 @@
     ],
     "scenario": {
       "villain": "Badoon",
-      "modulars": [
-        "Kree",
-        "YonRog"
-      ],
+      "modulars": ["Kree", "YonRog"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3210,9 +3047,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Hell"
-      ],
+      "modulars": ["Hell"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3228,10 +3063,7 @@
     ],
     "scenario": {
       "villain": "Ebony Maw",
-      "modulars": [
-        "Frost Giants",
-        "Hell"
-      ],
+      "modulars": ["Frost Giants", "Hell"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3251,10 +3083,7 @@
     ],
     "scenario": {
       "villain": "Badoon",
-      "modulars": [
-        "Kree",
-        "YonRog"
-      ],
+      "modulars": ["Kree", "YonRog"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3394,9 +3223,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Reavers"
-      ],
+      "modulars": ["Reavers"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3412,9 +3239,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3430,9 +3255,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3448,9 +3271,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3482,9 +3303,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "UNRESOLVED",
@@ -3500,9 +3319,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3518,9 +3335,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Hydra Patrol"
-      ],
+      "modulars": ["Hydra Patrol"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3536,9 +3351,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Zero T."
-      ],
+      "modulars": ["Zero T."],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3554,9 +3367,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Zero T."
-      ],
+      "modulars": ["Zero T."],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3572,9 +3383,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Zero T."
-      ],
+      "modulars": ["Zero T."],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3590,9 +3399,7 @@
     ],
     "scenario": {
       "villain": "Sinister Six",
-      "modulars": [
-        "Juggernaut"
-      ],
+      "modulars": ["Juggernaut"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3608,9 +3415,7 @@
     ],
     "scenario": {
       "villain": "Sinister Six",
-      "modulars": [
-        "Juggernaut"
-      ],
+      "modulars": ["Juggernaut"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3626,10 +3431,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Emergency",
-        "Criminals"
-      ],
+      "modulars": ["Emergency", "Criminals"],
       "standard-set": "II"
     },
     "result": "WIN",
@@ -3645,9 +3447,7 @@
     ],
     "scenario": {
       "villain": "Mysterio",
-      "modulars": [
-        "Emergency"
-      ],
+      "modulars": ["Emergency"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -3819,10 +3619,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "under-attack",
-        "armory"
-      ],
+      "modulars": ["under-attack", "armory"],
       "standard-set": "II"
     },
     "result": "UNRESOLVED",
@@ -3838,10 +3635,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "under-attack",
-        "armory"
-      ],
+      "modulars": ["under-attack", "armory"],
       "standard-set": "II"
     },
     "result": "WIN",
@@ -3857,9 +3651,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Mystique"
-      ],
+      "modulars": ["Mystique"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3875,9 +3667,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Mystique"
-      ],
+      "modulars": ["Mystique"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -3921,9 +3711,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Mystique"
-      ],
+      "modulars": ["Mystique"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4003,9 +3791,7 @@
     ],
     "scenario": {
       "villain": "Thanos",
-      "modulars": [
-        "Milano"
-      ],
+      "modulars": ["Milano"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4021,9 +3807,7 @@
     ],
     "scenario": {
       "villain": "Thanos",
-      "modulars": [
-        "Milano"
-      ],
+      "modulars": ["Milano"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4055,9 +3839,7 @@
     ],
     "scenario": {
       "villain": "Ultron",
-      "modulars": [
-        "Infinity Stones"
-      ],
+      "modulars": ["Infinity Stones"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4093,9 +3875,7 @@
     ],
     "scenario": {
       "villain": "Arnim Zola",
-      "modulars": [
-        "Ultron"
-      ],
+      "modulars": ["Ultron"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4111,9 +3891,7 @@
     ],
     "scenario": {
       "villain": "Arnim Zola",
-      "modulars": [
-        "Ultron"
-      ],
+      "modulars": ["Ultron"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4129,9 +3907,7 @@
     ],
     "scenario": {
       "villain": "Arnim Zola",
-      "modulars": [
-        "Ultron"
-      ],
+      "modulars": ["Ultron"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4199,9 +3975,7 @@
     ],
     "scenario": {
       "villain": "Kang",
-      "modulars": [
-        "Anachronauts"
-      ],
+      "modulars": ["Anachronauts"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4221,9 +3995,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Kang"
-      ],
+      "modulars": ["Kang"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -4299,10 +4071,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Goblin Gear",
-        "Rhino"
-      ],
+      "modulars": ["Goblin Gear", "Rhino"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4318,10 +4087,7 @@
     ],
     "scenario": {
       "villain": "Crossbones",
-      "modulars": [
-        "Goblin Gear",
-        "Rhino"
-      ],
+      "modulars": ["Goblin Gear", "Rhino"],
       "standard-set": "II"
     },
     "result": "WIN",
@@ -4357,9 +4123,7 @@
     ],
     "scenario": {
       "villain": "Taskmaster",
-      "modulars": [
-        "Kang"
-      ],
+      "modulars": ["Kang"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4375,9 +4139,7 @@
     ],
     "scenario": {
       "villain": "Taskmaster",
-      "modulars": [
-        "Kang"
-      ],
+      "modulars": ["Kang"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4437,9 +4199,7 @@
     ],
     "scenario": {
       "villain": "Rhino",
-      "modulars": [
-        "Emergency"
-      ],
+      "modulars": ["Emergency"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4455,9 +4215,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Titan Army"
-      ],
+      "modulars": ["Titan Army"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4473,9 +4231,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Titan Army"
-      ],
+      "modulars": ["Titan Army"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4575,13 +4331,9 @@
     ],
     "scenario": {
       "villain": "Nebula",
-      "modulars": [
-        "Titan Army"
-      ],
+      "modulars": ["Titan Army"],
       "standard-set": "I",
-      "notes": [
-        "Max Surge"
-      ]
+      "notes": ["Max Surge"]
     },
     "result": "WIN",
     "campaign": false
@@ -4616,13 +4368,9 @@
     ],
     "scenario": {
       "villain": "Nebula",
-      "modulars": [
-        "Titan Army"
-      ],
+      "modulars": ["Titan Army"],
       "standard-set": "I",
-      "notes": [
-        "Max Surge"
-      ]
+      "notes": ["Max Surge"]
     },
     "result": "WIN",
     "campaign": false
@@ -4837,9 +4585,7 @@
     ],
     "scenario": {
       "villain": "Four Horsemen",
-      "modulars": [
-        "Dark Riders"
-      ],
+      "modulars": ["Dark Riders"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4915,9 +4661,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Bomb"
-      ],
+      "modulars": ["Bomb"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4933,9 +4677,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Bomb"
-      ],
+      "modulars": ["Bomb"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -4951,9 +4693,7 @@
     ],
     "scenario": {
       "villain": "Mansion Attack",
-      "modulars": [
-        "Bomb"
-      ],
+      "modulars": ["Bomb"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -4985,9 +4725,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Mystique"
-      ],
+      "modulars": ["Mystique"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -5003,9 +4741,7 @@
     ],
     "scenario": {
       "villain": "Magneto",
-      "modulars": [
-        "Mystique"
-      ],
+      "modulars": ["Mystique"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5053,13 +4789,9 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Killmonger"
-      ],
+      "modulars": ["Killmonger"],
       "standard-set": "I",
-      "notes": [
-        "Killmonger"
-      ]
+      "notes": ["Killmonger"]
     },
     "result": "WIN",
     "campaign": false
@@ -5078,10 +4810,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Killmonger",
-        "Living Laser"
-      ],
+      "modulars": ["Killmonger", "Living Laser"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5097,9 +4826,7 @@
     ],
     "scenario": {
       "villain": "Kang",
-      "modulars": [
-        "Anachronauts"
-      ],
+      "modulars": ["Anachronauts"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -5183,9 +4910,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Brotherhood"
-      ],
+      "modulars": ["Brotherhood"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -5201,9 +4926,7 @@
     ],
     "scenario": {
       "villain": "Klaw",
-      "modulars": [
-        "Brotherhood"
-      ],
+      "modulars": ["Brotherhood"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5251,9 +4974,7 @@
     ],
     "scenario": {
       "villain": "Red Skull",
-      "modulars": [
-        "Weapon Master"
-      ],
+      "modulars": ["Weapon Master"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -5309,9 +5030,7 @@
     ],
     "scenario": {
       "villain": "Red Skull",
-      "modulars": [
-        "Weapon Master"
-      ],
+      "modulars": ["Weapon Master"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5695,9 +5414,7 @@
     ],
     "scenario": {
       "villain": "Dark Beast",
-      "modulars": [
-        "infinites"
-      ],
+      "modulars": ["infinites"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5713,9 +5430,7 @@
     ],
     "scenario": {
       "villain": "Dark Beast",
-      "modulars": [
-        "infinites"
-      ],
+      "modulars": ["infinites"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5755,9 +5470,7 @@
     ],
     "scenario": {
       "villain": "En Sabah Nur",
-      "modulars": [
-        "Arcade"
-      ],
+      "modulars": ["Arcade"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -5813,9 +5526,7 @@
     ],
     "scenario": {
       "villain": "Dark Beast",
-      "modulars": [
-        "infinites"
-      ],
+      "modulars": ["infinites"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -5851,10 +5562,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Shadowking",
-        "Sauron"
-      ],
+      "modulars": ["Shadowking", "Sauron"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -5874,9 +5582,7 @@
     ],
     "scenario": {
       "villain": "Loki",
-      "modulars": [
-        "Sauron"
-      ],
+      "modulars": ["Sauron"],
       "standard-set": "EXPERT"
     },
     "result": "WIN",
@@ -5892,9 +5598,7 @@
     ],
     "scenario": {
       "villain": "Magog",
-      "modulars": [
-        "Cracy Bang"
-      ],
+      "modulars": ["Cracy Bang"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -5910,9 +5614,7 @@
     ],
     "scenario": {
       "villain": "Mister Sinister",
-      "modulars": [
-        "Cracy Bang"
-      ],
+      "modulars": ["Cracy Bang"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -5928,9 +5630,7 @@
     ],
     "scenario": {
       "villain": "Mister Sinister",
-      "modulars": [
-        "Cracy Bang"
-      ],
+      "modulars": ["Cracy Bang"],
       "standard-set": "III"
     },
     "result": "DEFEAT",
@@ -5946,9 +5646,7 @@
     ],
     "scenario": {
       "villain": "Mister Sinister",
-      "modulars": [
-        "Cracy Bang"
-      ],
+      "modulars": ["Cracy Bang"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -6032,9 +5730,7 @@
     ],
     "scenario": {
       "villain": "Venom Goblin",
-      "modulars": [
-        "Arcade"
-      ],
+      "modulars": ["Arcade"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -6098,9 +5794,7 @@
     ],
     "scenario": {
       "villain": "Arnim Zola",
-      "modulars": [
-        "Military Arsenal"
-      ],
+      "modulars": ["Military Arsenal"],
       "standard-set": "III"
     },
     "result": "DEFEAT",
@@ -6120,9 +5814,7 @@
     ],
     "scenario": {
       "villain": "Arnim Zola",
-      "modulars": [
-        "Military Arsenal"
-      ],
+      "modulars": ["Military Arsenal"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -6314,10 +6006,7 @@
     ],
     "scenario": {
       "villain": "Citizen V",
-      "modulars": [
-        "Match IV",
-        "Moonstone"
-      ],
+      "modulars": ["Match IV", "Moonstone"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -6333,10 +6022,7 @@
     ],
     "scenario": {
       "villain": "Citizen V",
-      "modulars": [
-        "Match IV",
-        "Moonstone"
-      ],
+      "modulars": ["Match IV", "Moonstone"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -6356,9 +6042,7 @@
     ],
     "scenario": {
       "villain": "Sandman",
-      "modulars": [
-        "Inheritors"
-      ],
+      "modulars": ["Inheritors"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -6494,9 +6178,7 @@
     ],
     "scenario": {
       "villain": "Green Goblin",
-      "modulars": [
-        "Hellfire Club"
-      ],
+      "modulars": ["Hellfire Club"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -6516,9 +6198,7 @@
     ],
     "scenario": {
       "villain": "Green Goblin",
-      "modulars": [
-        "Hellfire Club"
-      ],
+      "modulars": ["Hellfire Club"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -6582,9 +6262,7 @@
     ],
     "scenario": {
       "villain": "Sabretooth",
-      "modulars": [
-        "Tom"
-      ],
+      "modulars": ["Tom"],
       "standard-set": "III"
     },
     "result": "UNRESOLVED",
@@ -6600,9 +6278,7 @@
     ],
     "scenario": {
       "villain": "Sabretooth",
-      "modulars": [
-        "Tom"
-      ],
+      "modulars": ["Tom"],
       "standard-set": "III"
     },
     "result": "DEFEAT",
@@ -6618,9 +6294,7 @@
     ],
     "scenario": {
       "villain": "Sabretooth",
-      "modulars": [
-        "Tom"
-      ],
+      "modulars": ["Tom"],
       "standard-set": "III"
     },
     "result": "UNRESOLVED",
@@ -6668,10 +6342,7 @@
     ],
     "scenario": {
       "villain": "Citizen V",
-      "modulars": [
-        "Widow",
-        "Match IV"
-      ],
+      "modulars": ["Widow", "Match IV"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -6687,11 +6358,7 @@
     ],
     "scenario": {
       "villain": "Citizen V",
-      "modulars": [
-        "Moonstone",
-        "Songbird",
-        "Viper"
-      ],
+      "modulars": ["Moonstone", "Songbird", "Viper"],
       "standard-set": "III"
     },
     "result": "DEFEAT",
@@ -6727,9 +6394,7 @@
     ],
     "scenario": {
       "villain": "Sandman",
-      "modulars": [
-        "Sinister 6"
-      ],
+      "modulars": ["Sinister 6"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -6761,11 +6426,7 @@
     ],
     "scenario": {
       "villain": "Citizen V",
-      "modulars": [
-        "Batroc",
-        "Batroc Crew",
-        "Match IV"
-      ],
+      "modulars": ["Batroc", "Batroc Crew", "Match IV"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -6781,9 +6442,7 @@
     ],
     "scenario": {
       "villain": "Black Widow",
-      "modulars": [
-        "Blizzard"
-      ],
+      "modulars": ["Blizzard"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -6799,9 +6458,7 @@
     ],
     "scenario": {
       "villain": "Wrecker",
-      "modulars": [
-        "Blizzard"
-      ],
+      "modulars": ["Blizzard"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -6817,9 +6474,7 @@
     ],
     "scenario": {
       "villain": "Wrecker",
-      "modulars": [
-        "Blizzard"
-      ],
+      "modulars": ["Blizzard"],
       "standard-set": "II"
     },
     "result": "DEFEAT",
@@ -6835,12 +6490,7 @@
     ],
     "scenario": {
       "villain": "Wrecking Crew",
-      "modulars": [
-        "Crossbones",
-        "Bomb",
-        "Emergency",
-        "Streets"
-      ],
+      "modulars": ["Crossbones", "Bomb", "Emergency", "Streets"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -6856,12 +6506,7 @@
     ],
     "scenario": {
       "villain": "Wrecking Crew",
-      "modulars": [
-        "Crossbones",
-        "Bomb",
-        "Emergency",
-        "Streets"
-      ],
+      "modulars": ["Crossbones", "Bomb", "Emergency", "Streets"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -6881,11 +6526,7 @@
     ],
     "scenario": {
       "villain": "Citizen V",
-      "modulars": [
-        "Atlas",
-        "Joystick",
-        "Techno"
-      ],
+      "modulars": ["Atlas", "Joystick", "Techno"],
       "standard-set": "EXPERT"
     },
     "result": "WIN",
@@ -6905,9 +6546,7 @@
     ],
     "scenario": {
       "villain": "Collector II",
-      "modulars": [
-        "Badoon"
-      ],
+      "modulars": ["Badoon"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -6943,9 +6582,7 @@
     ],
     "scenario": {
       "villain": "Venom",
-      "modulars": [
-        "Joystick"
-      ],
+      "modulars": ["Joystick"],
       "standard-set": "I"
     },
     "result": "DEFEAT",
@@ -7125,9 +6762,7 @@
     ],
     "scenario": {
       "villain": "Mister Sinister",
-      "modulars": [
-        "infinites"
-      ],
+      "modulars": ["infinites"],
       "standard-set": "III"
     },
     "result": "DEFEAT",
@@ -7143,9 +6778,7 @@
     ],
     "scenario": {
       "villain": "Mister Sinister",
-      "modulars": [
-        "infinites"
-      ],
+      "modulars": ["infinites"],
       "standard-set": "III"
     },
     "result": "WIN",
@@ -7213,9 +6846,7 @@
     ],
     "scenario": {
       "villain": "Mister Sinister",
-      "modulars": [
-        "infinites"
-      ],
+      "modulars": ["infinites"],
       "standard-set": "I"
     },
     "result": "WIN",
@@ -7255,9 +6886,7 @@
     ],
     "scenario": {
       "villain": "Marauders II",
-      "modulars": [
-        "Greycrow"
-      ],
+      "modulars": ["Greycrow"],
       "standard-set": "EXPERT"
     },
     "result": "DEFEAT",
@@ -7277,9 +6906,7 @@
     ],
     "scenario": {
       "villain": "Marauders II",
-      "modulars": [
-        "Harpoon"
-      ],
+      "modulars": ["Harpoon"],
       "standard-set": "EXPERT"
     },
     "result": "WIN",
@@ -7315,10 +6942,7 @@
     ],
     "scenario": {
       "villain": "Hela",
-      "modulars": [
-        "Terror",
-        "Fantasy"
-      ],
+      "modulars": ["Terror", "Fantasy"],
       "standard-set": "EXPERT"
     },
     "result": "WIN",
@@ -7343,5 +6967,181 @@
     },
     "result": "WIN",
     "campaign": true
+  },
+  {
+    "id": 402,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": ["Widow", "Songbird"],
+      "standard-set": "I"
+    },
+    "result": "UNRESOLVED",
+    "campaign": false
+  },
+  {
+    "id": 403,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": ["Widow", "Songbird"],
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 404,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "MODOK",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 405,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 406,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 407,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "DEFEAT",
+    "campaign": false
+  },
+  {
+    "id": 408,
+    "heroes": [
+      {
+        "hero": "Hercules",
+        "aspect": "Leadership"
+      }
+    ],
+    "scenario": {
+      "villain": "Ultron",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 409,
+    "heroes": [
+      {
+        "hero": "Ant-Man",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Citizen V",
+      "modulars": ["Widow", "Songbird"],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 410,
+    "heroes": [
+      {
+        "hero": "Ant-Man",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Loki",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 411,
+    "heroes": [
+      {
+        "hero": "Ant-Man",
+        "aspect": "Justice"
+      }
+    ],
+    "scenario": {
+      "villain": "Tower Defense",
+      "modulars": null,
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
+  },
+  {
+    "id": 412,
+    "heroes": [
+      {
+        "hero": "Ghost-Spider",
+        "aspect": "Aggression"
+      }
+    ],
+    "scenario": {
+      "villain": "Sandman",
+      "modulars": ["Criminals"],
+      "standard-set": "I"
+    },
+    "result": "WIN",
+    "campaign": false
   }
 ]

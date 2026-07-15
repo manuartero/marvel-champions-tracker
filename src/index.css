@@ -6,10 +6,51 @@
   padding: 0;
 }
 
+:root {
+  /* surfaces */
+  --ink: #0c0b10;
+  --ink-raised: #18161e;
+  --ink-line: #2c2935;
+
+  /* case-file paper */
+  --parchment: #e9dfc4;
+  --parchment-soft: #f2e9d0;
+  --parchment-dim: #c7b98d;
+  --parchment-line: #b3a172;
+
+  /* text on paper / text on ink */
+  --ink-text: #241e17;
+  --ink-text-soft: #574c39;
+  --paper-text: #d9cca0;
+  --paper-text-dim: #8a7f66;
+
+  /* accents */
+  --stamp-red: #af2921;
+  --stamp-red-dim: rgba(175, 41, 33, 0.28);
+
+  /* aspects — muted, inked versions of the physical card sleeve colors */
+  --aspect-aggression: #af2921;
+  --aspect-justice: #c1922c;
+  --aspect-leadership: #2f5c82;
+  --aspect-protection: #3c6b45;
+  --aspect-pool: #723d78;
+  --aspect-basic: #6a6153;
+
+  /* win-rate tiers */
+  --win-good: #3c6b45;
+  --win-mid: #b8862e;
+  --win-bad: #af2921;
+
+  /* type */
+  --font-display: "Bangers", system-ui, sans-serif;
+  --font-heading: "Barlow Condensed", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", monospace;
+}
+
 body {
-  font-family: system-ui, -apple-system, sans-serif;
-  background: #0a0a0a;
-  color: #f0f0f0;
+  font-family: var(--font-heading);
+  background: var(--ink);
+  color: var(--paper-text);
   min-height: 100dvh;
 }
 

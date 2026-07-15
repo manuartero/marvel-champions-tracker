@@ -1,0 +1,156 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  column-gap: 2.2rem;
+  row-gap: 1rem;
+  padding-bottom: 0;
+  border-bottom: 2px solid var(--ink-line);
+  margin-bottom: 2rem;
+}
+
+.group {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.65rem;
+}
+
+.label {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--paper-text-dim);
+  white-space: nowrap;
+  margin-bottom: 10px;
+}
+
+.pills {
+  display: flex;
+}
+
+/* each pill reads as a folder tab: narrower top edge, overlapping its
+   neighbor, sitting low until active — then it's "pulled" to the front */
+.pill {
+  font-family: var(--font-heading);
+  cursor: pointer;
+  border: none;
+  display: inline-block;
+  padding: 7px 13px 8px;
+  margin-right: -9px;
+  clip-path: polygon(14% 0, 86% 0, 100% 100%, 0% 100%);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--ink-raised);
+  color: var(--paper-text-dim);
+  transform: translateY(7px);
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.pills .pill:last-child {
+  margin-right: 0;
+}
+
+.pill:hover {
+  transform: translateY(3px);
+  color: var(--paper-text);
+}
+
+.pillActive {
+  transform: translateY(0);
+  color: #fff;
+  z-index: 1;
+  position: relative;
+}
+
+.aggression {
+  background: color-mix(
+    in srgb,
+    var(--aspect-aggression) 24%,
+    var(--ink-raised)
+  );
+}
+.justice {
+  background: color-mix(in srgb, var(--aspect-justice) 24%, var(--ink-raised));
+}
+.leadership {
+  background: color-mix(
+    in srgb,
+    var(--aspect-leadership) 24%,
+    var(--ink-raised)
+  );
+}
+.protection {
+  background: color-mix(
+    in srgb,
+    var(--aspect-protection) 24%,
+    var(--ink-raised)
+  );
+}
+.pool {
+  background: color-mix(in srgb, var(--aspect-pool) 24%, var(--ink-raised));
+}
+.basic {
+  background: color-mix(in srgb, var(--aspect-basic) 24%, var(--ink-raised));
+}
+
+.aggression.pillActive {
+  background: var(--aspect-aggression);
+}
+.justice.pillActive {
+  background: var(--aspect-justice);
+  color: var(--ink-text);
+}
+.leadership.pillActive {
+  background: var(--aspect-leadership);
+}
+.protection.pillActive {
+  background: var(--aspect-protection);
+}
+.pool.pillActive {
+  background: var(--aspect-pool);
+}
+.basic.pillActive {
+  background: var(--aspect-basic);
+}
+
+/* standard-set tabs — plain index tabs, like numbered dividers in a folder */
+.setPill {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background: var(--ink-raised);
+  color: var(--paper-text-dim);
+}
+
+.setPillActive {
+  background: var(--parchment);
+  color: var(--ink-text);
+}
+
+/* clear button — a small red cancellation stamp */
+.clear {
+  border: 1.5px solid var(--stamp-red);
+  background: none;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: auto;
+  margin-bottom: 2px;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--stamp-red);
+  padding: 5px 11px;
+  border-radius: 2px;
+  transform: rotate(-1.5deg);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.clear:hover {
+  background: var(--stamp-red);
+  color: var(--parchment-soft);
+}

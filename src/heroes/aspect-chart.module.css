@@ -1,0 +1,47 @@
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label {
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-text-soft);
+  width: 76px;
+  flex-shrink: 0;
+}
+
+.track {
+  flex: 1;
+  height: 4px;
+  background: var(--parchment-line);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.stats {
+  font-size: 0.6rem;
+  color: var(--ink-text-soft);
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+  white-space: nowrap;
+  width: 64px;
+  text-align: right;
+  flex-shrink: 0;
+}
